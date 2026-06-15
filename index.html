@@ -10,6 +10,11 @@
 <link rel="stylesheet" href="design-tokens.css">
 <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
 <script src="https://unpkg.com/lucide@latest"></script>
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    if(window.lucide) lucide.createIcons();
+  });
+</script>
 <style>
 /* Tokens em design-tokens.css — aqui só estilos de componente */
 *{box-sizing:border-box;margin:0;padding:0}
