@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Keep Nomad · Command</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%232a1a0e'/><text x='50' y='68' font-size='58' text-anchor='middle' fill='%23c4a882' font-family='sans-serif' font-weight='700'>K</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="design-tokens.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<script src="https://unpkg.com/lucide@latest"></script>
+<style>
+/* Tokens em design-tokens.css — aqui só estilos de componente */
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:var(--font-body),system-ui,sans-serif;background:var(--bg);color:var(--text);font-size:14px;line-height:1.5;-webkit-font-smoothing:antialiased}
+h1,h2,h3,.num{font-family:var(--font-display),sans-serif}
+.tnum{font-variant-numeric:tabular-nums}
+.eyebrow{font-size:12px;text-transform:uppercase;letter-spacing:1.5px;color:var(--dunas-marrom);font-weight:600}
+.shell{display:flex;min-height:100vh}
+.sidebar{width:220px;background:var(--dunas-escuro);color:var(--dunas-creme);position:fixed;top:0;bottom:0;left:0;display:flex;flex-direction:column;padding:24px 16px;z-index:20}
+.brand{display:flex;align-items:center;gap:10px;padding:0 8px 28px}
+.brand .mark{width:34px;height:34px;border-radius:9px;background:linear-gradient(135deg,var(--dunas-dourado),var(--dunas-marrom));display:grid;place-items:center;font-family:var(--font-display);font-weight:700;color:var(--dunas-escuro);font-size:18px;flex:none}
+.brand .name{font-family:var(--font-display);font-weight:700;font-size:15px;line-height:1.15;letter-spacing:.2px}
+.brand .name small{display:block;font-family:var(--font-body);font-weight:400;font-size:11px;color:var(--dunas-dourado);letter-spacing:.5px}
+.nav{display:flex;flex-direction:column;gap:2px;margin-top:4px}
+.nav a{display:flex;align-items:center;gap:11px;padding:9px 12px;border-radius:var(--radius-sm);color:#c9b69e;text-decoration:none;font-size:13.5px;font-weight:500;transition:all .15s ease}
+.nav a svg{width:17px;height:17px}
+.nav a:hover{background:rgba(196,168,130,.10);color:var(--dunas-creme)}
+.nav a.active{background:rgba(196,168,130,.16);color:#fff}
+.nav .sec{font-size:10.5px;text-transform:uppercase;letter-spacing:1.5px;color:#7a6450;padding:18px 12px 6px}
+.side-foot{margin-top:auto;padding:12px;border-radius:var(--radius-sm);background:rgba(196,168,130,.08);display:flex;align-items:center;gap:10px}
+.side-foot .av{width:32px;height:32px;border-radius:50%;background:var(--dunas-dourado);color:var(--dunas-escuro);display:grid;place-items:center;font-family:var(--font-display);font-weight:700;font-size:13px;flex:none}
+.side-foot .who{font-size:12.5px;font-weight:600;color:var(--dunas-creme)}
+.side-foot .who small{display:block;font-weight:400;color:#9c876f;font-size:11px}
+.main{margin-left:220px;flex:1;min-width:0}
+.wrap{max-width:1280px;margin:0 auto;padding:32px}
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:28px;flex-wrap:wrap}
+.topbar h1{font-size:28px;font-weight:700;letter-spacing:-.5px}
+.topbar .sub{color:var(--text-muted);font-size:13.5px;margin-top:3px}
+.topbar-actions{display:flex;align-items:center;gap:10px}
+.live-pill{display:inline-flex;align-items:center;gap:7px;background:var(--surface);border:1px solid var(--border);border-radius:99px;padding:7px 14px;font-size:12.5px;font-weight:600;color:var(--text-muted);box-shadow:var(--shadow)}
+.live-pill .dot{width:8px;height:8px;border-radius:50%;background:var(--ok);box-shadow:0 0 0 0 rgba(93,138,78,.5);animation:pulse 2s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(93,138,78,.45)}70%{box-shadow:0 0 0 7px rgba(93,138,78,0)}100%{box-shadow:0 0 0 0 rgba(93,138,78,0)}}
+.btn{font-family:var(--font-body);font-size:13.5px;font-weight:600;border-radius:var(--radius-sm);padding:10px 18px;border:1px solid transparent;cursor:pointer;display:inline-flex;align-items:center;gap:8px;transition:all .15s ease}
+.btn svg{width:16px;height:16px}
+.btn-primary{background:var(--dunas-escuro);color:var(--dunas-creme)}
+.btn-primary:hover{background:var(--dunas-marrom);transform:translateY(-1px)}
+.btn-ghost{background:var(--surface);color:var(--text);border-color:var(--border)}
+.btn-ghost:hover{background:var(--surface-2)}
+.kpi-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px;margin-bottom:32px}
+.kpi{background:var(--surface);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px;position:relative;overflow:hidden;transition:all .15s ease}
+.kpi:hover{transform:translateY(-2px);box-shadow:0 2px 6px rgba(42,26,14,.08),0 10px 28px rgba(42,26,14,.07)}
+.kpi-head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:14px}
+.kpi-head .ic{width:30px;height:30px;border-radius:8px;background:var(--surface-2);display:grid;place-items:center;color:var(--dunas-marrom)}
+.kpi-head .ic svg{width:16px;height:16px}
+.kpi .val{font-family:var(--font-display);font-weight:700;font-size:34px;line-height:1;letter-spacing:-1px;display:flex;align-items:baseline;gap:4px}
+.kpi .val .pre{font-size:18px;color:var(--text-muted);font-weight:600}
+.kpi .val .suf{font-size:17px;color:var(--text-muted);font-weight:600}
+.kpi .ctx{margin-top:11px;font-size:12.5px;font-weight:500;display:flex;align-items:center;gap:5px}
+.kpi .ctx svg{width:14px;height:14px}
+.up{color:var(--ok)} .down{color:var(--danger)} .flat{color:var(--text-muted)}
+.kpi .val.flash{animation:breathe .9s ease}
+@keyframes breathe{0%{color:var(--text)}25%{color:var(--dunas-marrom);transform:scale(1.015)}100%{color:var(--text);transform:scale(1)}}
+.section{margin-bottom:32px}
+.section-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:16px}
+.section-head h2{font-size:18px;font-weight:600}
+.cols{display:grid;grid-template-columns:1.6fr 1fr;gap:16px}
+.card{background:var(--surface);border-radius:var(--radius);box-shadow:var(--shadow);padding:22px}
+.card-title{font-size:15px;font-weight:600;font-family:var(--font-display);display:flex;align-items:center;gap:8px}
+.card-title svg{width:17px;height:17px;color:var(--dunas-marrom)}
+.card-sub{font-size:12.5px;color:var(--text-muted);margin-top:3px}
+.chart-box{height:240px;margin-top:16px;position:relative}
+.chart-box.sm{height:210px}
+table{width:100%;border-collapse:collapse}
+thead th{background:var(--surface-2);text-align:left;font-size:11px;text-transform:uppercase;letter-spacing:.8px;color:var(--text-muted);font-weight:600;padding:11px 14px}
+thead th.r{text-align:right}
+tbody td{padding:14px;border-bottom:1px solid var(--border);font-size:13px}
+tbody td.r{text-align:right;font-variant-numeric:tabular-nums;font-weight:600}
+tbody tr{transition:background .15s ease}
+tbody tr:hover{background:var(--surface-2)}
+tbody tr:last-child td{border-bottom:none}
+.camp{display:flex;align-items:center;gap:11px}
+.camp .pf{width:26px;height:26px;border-radius:7px;display:grid;place-items:center;color:#fff;flex:none}
+.camp .pf svg{width:14px;height:14px}
+.pf.meta{background:#1877f2}.pf.ga4{background:#e8710a}
+.camp .nm{font-weight:600;font-size:13px}
+.camp .nm small{display:block;font-weight:400;color:var(--text-muted);font-size:11.5px}
+.badge{display:inline-flex;align-items:center;gap:6px;border-radius:99px;padding:4px 11px;font-size:12px;font-weight:600}
+.badge .bd{width:6px;height:6px;border-radius:50%}
+.badge.ok{background:rgba(93,138,78,.12);color:var(--ok)} .badge.ok .bd{background:var(--ok)}
+.badge.warn{background:rgba(194,145,46,.14);color:var(--warn)} .badge.warn .bd{background:var(--warn)}
+.badge.crit{background:rgba(181,84,58,.12);color:var(--danger)} .badge.crit .bd{background:var(--danger)}
+.row-act{opacity:0;transition:opacity .15s ease;display:flex;gap:4px;justify-content:flex-end}
+tbody tr:hover .row-act{opacity:1}
+.iconbtn{background:none;border:none;cursor:pointer;color:var(--text-muted);padding:5px;border-radius:6px;display:grid;place-items:center}
+.iconbtn:hover{background:var(--dunas-creme);color:var(--dunas-escuro)}
+.iconbtn svg{width:15px;height:15px}
+.cre-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.cre{background:var(--surface);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden;transition:all .15s ease}
+.cre:hover{transform:translateY(-2px);box-shadow:0 2px 6px rgba(42,26,14,.08),0 10px 28px rgba(42,26,14,.07)}
+.cre .thumb{height:120px;background:linear-gradient(135deg,var(--dunas-dourado),var(--dunas-marrom));position:relative;display:grid;place-items:center}
+.cre .thumb svg{width:34px;height:34px;color:rgba(255,255,255,.65)}
+.cre .thumb .rk{position:absolute;top:10px;left:10px;background:rgba(42,26,14,.7);color:var(--dunas-creme);font-family:var(--font-display);font-weight:700;font-size:12px;padding:3px 9px;border-radius:99px;backdrop-filter:blur(4px)}
+.cre .thumb .live{position:absolute;top:10px;right:10px}
+.cre .body{padding:16px}
+.cre .body .t{font-size:13.5px;font-weight:600;margin-bottom:2px}
+.cre .body .meta{font-size:11.5px;color:var(--text-muted);margin-bottom:13px}
+.cre .stats{display:flex;justify-content:space-between;gap:8px}
+.cre .stats .s{flex:1}
+.cre .stats .s .lab{font-size:10.5px;text-transform:uppercase;letter-spacing:.5px;color:var(--text-muted);font-weight:600}
+.cre .stats .s .v{font-family:var(--font-display);font-weight:700;font-size:17px;margin-top:2px;font-variant-numeric:tabular-nums}
+.toast-wrap{position:fixed;right:24px;bottom:24px;display:flex;flex-direction:column;gap:10px;z-index:60}
+.toast{background:var(--dunas-escuro);color:var(--dunas-creme);padding:13px 18px;border-radius:var(--radius-sm);box-shadow:0 8px 30px rgba(42,26,14,.25);font-size:13px;display:flex;align-items:center;gap:10px;animation:slidein .25s ease}
+.toast svg{width:17px;height:17px;color:var(--dunas-dourado)}
+@keyframes slidein{from{transform:translateY(12px);opacity:0}to{transform:translateY(0);opacity:1}}
+@media (max-width:980px){.cols{grid-template-columns:1fr}}
+@media (max-width:768px){
+  .sidebar{position:static;width:100%;flex-direction:row;align-items:center;padding:12px 16px;overflow-x:auto}
+  .brand{padding:0 16px 0 0}.nav{flex-direction:row;margin:0}.nav .sec,.side-foot{display:none}
+  .main{margin-left:0}.wrap{padding:20px}
+}
+@media (max-width:380px){.kpi .val{font-size:28px}.topbar h1{font-size:23px}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="shell">
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="mark">K</div>
+      <div class="name">Keep Nomad<small>Command</small></div>
+    </div>
+    <nav class="nav">
+      <a href="#" class="active"><i data-lucide="layout-dashboard"></i> Visão geral</a>
+      <a href="#"><i data-lucide="megaphone"></i> Campanhas</a>
+      <a href="#"><i data-lucide="image"></i> Criativos</a>
+      <a href="#"><i data-lucide="line-chart"></i> Performance</a>
+      <div class="sec">Fontes</div>
+      <a href="#"><i data-lucide="facebook"></i> Meta Ads</a>
+      <a href="#"><i data-lucide="bar-chart-3"></i> GA4</a>
+      <div class="sec">Time</div>
+      <a href="#"><i data-lucide="users"></i> Analistas</a>
+      <a href="#"><i data-lucide="settings"></i> Configurações</a>
+    </nav>
+    <div class="side-foot">
+      <div class="av">R</div>
+      <div class="who">Raylla<small>CEO · Ray Marketing</small></div>
+    </div>
+  </aside>
+
+  <main class="main">
+    <div class="wrap">
+      <div class="topbar">
+        <div>
+          <h1>Command Center</h1>
+          <div class="sub" id="subline">carregando…</div>
+        </div>
+        <div class="topbar-actions">
+          <span class="live-pill"><span class="dot"></span> Meta Ads · atualiz. <span id="updAgo">—</span></span>
+          <button class="btn btn-ghost" onclick="toast('Exportando relatório…','file-down')"><i data-lucide="download"></i> Exportar</button>
+          <button class="btn btn-primary" onclick="manualSync()"><i data-lucide="refresh-cw"></i> Atualizar</button>
+        </div>
+      </div>
+
+      <div class="kpi-grid" id="kpiGrid"></div>
+
+      <div class="section">
+        <div class="cols">
+          <div class="card">
+            <div class="card-title"><i data-lucide="activity"></i> Investimento × Cliques</div>
+            <div class="card-sub" id="lineSub">por dia</div>
+            <div class="chart-box"><canvas id="lineChart"></canvas></div>
+          </div>
+          <div class="card">
+            <div class="card-title"><i data-lucide="pie-chart"></i> Saúde das campanhas</div>
+            <div class="card-sub" id="donutSub">por faixa de CPL</div>
+            <div class="chart-box sm"><canvas id="donutChart"></canvas></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="section">
+        <div class="section-head">
+          <h2>Campanhas ativas</h2>
+          <button class="btn btn-ghost" onclick="toast('Filtros em breve','sliders-horizontal')"><i data-lucide="sliders-horizontal"></i> Filtrar</button>
+        </div>
+        <div class="card" style="padding:0;overflow:hidden">
+          <table>
+            <thead><tr>
+              <th>Campanha</th><th>Status</th><th class="r">Investido</th>
+              <th class="r">CPL real</th><th class="r">Leads</th><th class="r"></th>
+            </tr></thead>
+            <tbody id="campBody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="section">
+        <div class="section-head">
+          <h2>Criativos em destaque</h2>
+          <span class="eyebrow">Top por investimento</span>
+        </div>
+        <div class="cre-grid" id="creGrid"></div>
+      </div>
+    </div>
+  </main>
+</div>
+<div class="toast-wrap" id="toastWrap"></div>
+
+<script>
+/* ===== Fallback embutido: garante render mesmo sem fetch (file://) =====
+   Em produção (GitHub Pages) o data.json fresco da rotina horária prevalece. */
+const FALLBACK = {"account":"CA · Keep Nomad","window":"8–14 jun 2026 (últimos 7 dias)","updated_at":"2026-06-15T18:00:00Z","kpis":[{"label":"Investimento · 7d","icon":"wallet","pre":"R$","val":"24.486","suf":"","ctx":"~R$ 3.498/dia","ctxClass":"flat","ctxIcon":"calendar-days"},{"label":"Leads qualif.","icon":"user-check","pre":"","val":"7.400","suf":"","ctx":"50% de 14.801 contatos","ctxClass":"flat","ctxIcon":"filter"},{"label":"CPL real","icon":"user-plus","pre":"R$","val":"3,31","suf":"","ctx":"qualif. por origem website","ctxClass":"up","ctxIcon":"check"},{"label":"CTR médio","icon":"mouse-pointer-click","pre":"","val":"2,88","suf":"%","ctx":"estável na semana","ctxClass":"flat","ctxIcon":"minus"},{"label":"CPC médio","icon":"coins","pre":"R$","val":"0,20","suf":"","ctx":"clique barato","ctxClass":"up","ctxIcon":"trending-down"},{"label":"Impressões","icon":"eye","pre":"","val":"4,37","suf":"M","ctx":"125.520 cliques","ctxClass":"flat","ctxIcon":"users"}],"daily":{"labels":["8/6","9/6","10/6","11/6","12/6","13/6","14/6"],"spend":[2920.72,2690.14,3578.04,3926.35,3184.28,3562.47,4624.40],"clicks":[17221,15427,18674,19491,15548,17632,21527]},"health":{"ok":4,"warn":3,"crit":1},"campaigns":[{"nm":"W23 · Várias Cidades","src":"Captação · Leads","pf":"meta","st":"ok","spend":"R$ 10.273","cpl":"R$ 3,05","leads":"3.365"},{"nm":"W22 · Nova LP (orç. reduzido)","src":"Captação · Leads","pf":"meta","st":"ok","spend":"R$ 6.788","cpl":"R$ 2,77","leads":"2.454"},{"nm":"W22 · Nova LP (cópia)","src":"Captação · Leads","pf":"meta","st":"warn","spend":"R$ 4.466","cpl":"R$ 4,28","leads":"1.043"},{"nm":"W23 · Várias Cidades V2","src":"Captação · Leads","pf":"meta","st":"ok","spend":"R$ 1.441","cpl":"R$ 3,37","leads":"427"},{"nm":"W24 · Jakarta + Outras","src":"Captação · Forms","pf":"meta","st":"crit","spend":"R$ 990","cpl":"R$ 247,43","leads":"4"},{"nm":"W24 · Jakarta (cópia)","src":"Captação · Forms","pf":"meta","st":"warn","spend":"R$ 382","cpl":"R$ 4,13","leads":"93"},{"nm":"Instagram · Tráfego","src":"Tráfego · W21","pf":"meta","st":"ok","spend":"R$ 76","cpl":"—","leads":"—"},{"nm":"W23 · Várias Cidades (cópia)","src":"Captação · Leads","pf":"meta","st":"warn","spend":"R$ 70","cpl":"R$ 4,69","leads":"15"}],"creatives":[{"t":"VID-54 · 40s","meta":"W22 · Captação","ctr":"2,33%","cpl":"R$ 2,66","ic":"video","live":true},{"t":"VID-69 · 60s","meta":"W23 · Captação","ctr":"4,07%","cpl":"R$ 2,72","ic":"video","live":true},{"t":"VID-35 · script 6","meta":"W21 · Captação","ctr":"3,06%","cpl":"R$ 4,14","ic":"video","live":false},{"t":"VID-40 · script 11","meta":"W21 · Captação","ctr":"3,95%","cpl":"R$ 4,52","ic":"video","live":false},{"t":"VID-72 · 90s","meta":"W23 · Captação","ctr":"2,72%","cpl":"R$ 3,02","ic":"video","live":false},{"t":"VID-68 · 50s","meta":"W23 · Captação","ctr":"3,04%","cpl":"R$ 3,08","ic":"video","live":false}]};
+
+const cssVar=n=>getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+const C={escuro:cssVar('--dunas-escuro'),marrom:cssVar('--dunas-marrom'),dourado:cssVar('--dunas-dourado'),ok:cssVar('--ok'),warn:cssVar('--warn'),danger:cssVar('--danger'),border:cssVar('--border'),muted:cssVar('--text-muted')};
+const FONT_DISPLAY=cssVar('--font-display')||'Sora';
+Chart.defaults.font.family=cssVar('--font-body')||'Inter';
+const stLabel={ok:'Saudável',warn:'Atenção',crit:'Crítico'};
+let lineChart, donutChart, lastUpdated=null;
+
+function toast(msg, icon='check-circle'){
+  const w=document.getElementById('toastWrap');
+  const t=document.createElement('div'); t.className='toast';
+  t.innerHTML=`<i data-lucide="${icon}"></i> ${msg}`;
+  w.appendChild(t); lucide.createIcons();
+  setTimeout(()=>{t.style.transition='opacity .3s,transform .3s';t.style.opacity='0';t.style.transform='translateY(8px)';setTimeout(()=>t.remove(),300);},3000);
+}
+
+function render(d){
+  document.getElementById('subline').textContent = `${d.account} · janela ${d.window}`;
+  lastUpdated = d.updated_at ? new Date(d.updated_at) : new Date();
+  document.getElementById('lineSub').textContent = 'Por dia — ' + d.window.replace(/ \(.*\)/,'');
+  document.getElementById('donutSub').textContent = `${d.campaigns.length} campanhas por faixa de CPL`;
+
+  /* KPIs */
+  document.getElementById('kpiGrid').innerHTML = d.kpis.map(k=>`
+    <div class="kpi">
+      <div class="kpi-head"><span class="eyebrow">${k.label}</span><span class="ic"><i data-lucide="${k.icon}"></i></span></div>
+      <div class="val">${k.pre?`<span class="pre">${k.pre}</span>`:''}<span class="n">${k.val}</span>${k.suf?`<span class="suf">${k.suf}</span>`:''}</div>
+      <div class="ctx ${k.ctxClass}"><i data-lucide="${k.ctxIcon}"></i> ${k.ctx}</div>
+    </div>`).join('');
+
+  /* Campanhas */
+  document.getElementById('campBody').innerHTML = d.campaigns.map(c=>`
+    <tr>
+      <td><div class="camp"><span class="pf ${c.pf}"><i data-lucide="${c.pf==='meta'?'facebook':'bar-chart-3'}"></i></span><span class="nm">${c.nm}<small>${c.src}</small></span></div></td>
+      <td><span class="badge ${c.st}"><span class="bd"></span>${stLabel[c.st]}</span></td>
+      <td class="r">${c.spend}</td>
+      <td class="r">${c.cpl}</td>
+      <td class="r">${c.leads}</td>
+      <td class="r"><div class="row-act">
+        <button class="iconbtn" title="Detalhes" onclick="toast('Abrindo campanha','external-link')"><i data-lucide="arrow-up-right"></i></button>
+        <button class="iconbtn" title="Pausar" onclick="toast('Campanha pausada','pause')"><i data-lucide="pause"></i></button>
+      </div></td>
+    </tr>`).join('');
+
+  /* Criativos */
+  document.getElementById('creGrid').innerHTML = d.creatives.map((c,i)=>`
+    <div class="cre">
+      <div class="thumb"><i data-lucide="${c.ic}"></i><span class="rk">#${i+1}</span>
+        ${c.live?'<span class="live live-pill" style="padding:3px 9px;font-size:11px;background:rgba(42,26,14,.55);border:none;color:var(--dunas-creme)"><span class="dot"></span></span>':''}
+      </div>
+      <div class="body"><div class="t">${c.t}</div><div class="meta">${c.meta}</div>
+        <div class="stats">
+          <div class="s"><div class="lab">CTR</div><div class="v">${c.ctr}</div></div>
+          <div class="s"><div class="lab">CPL</div><div class="v">${c.cpl}</div></div>
+        </div>
+      </div>
+    </div>`).join('');
+
+  lucide.createIcons();
+
+  /* Gráficos (recria a cada render) */
+  if(lineChart) lineChart.destroy();
+  lineChart = new Chart(document.getElementById('lineChart'),{
+    type:'line',
+    data:{labels:d.daily.labels,datasets:[
+      {label:'Investimento',data:d.daily.spend,borderColor:C.marrom,backgroundColor:'rgba(107,69,48,.08)',fill:true,tension:.4,borderWidth:2.5,pointRadius:0,pointHoverRadius:5,yAxisID:'y'},
+      {label:'Cliques',data:d.daily.clicks,borderColor:C.dourado,backgroundColor:'transparent',fill:false,tension:.4,borderWidth:2.5,borderDash:[5,4],pointRadius:0,pointHoverRadius:5,yAxisID:'y1'}
+    ]},
+    options:{responsive:true,maintainAspectRatio:false,interaction:{mode:'index',intersect:false},
+      plugins:{legend:{position:'bottom',labels:{boxWidth:10,boxHeight:10,usePointStyle:true,padding:16,font:{size:12}}},
+        tooltip:{backgroundColor:C.escuro,padding:11,cornerRadius:8,titleFont:{family:FONT_DISPLAY},callbacks:{label:c=>c.dataset.label==='Investimento'?` Investimento: R$ ${c.parsed.y.toLocaleString('pt-BR',{minimumFractionDigits:2})}`:` Cliques: ${c.parsed.y.toLocaleString('pt-BR')}`}}},
+      scales:{x:{grid:{display:false},border:{display:false}},
+        y:{position:'left',grid:{color:C.border},border:{display:false},ticks:{callback:v=>'R$ '+(v/1000)+'k'}},
+        y1:{position:'right',grid:{display:false},border:{display:false},ticks:{callback:v=>(v/1000)+'k'}}}}
+  });
+  if(donutChart) donutChart.destroy();
+  donutChart = new Chart(document.getElementById('donutChart'),{
+    type:'doughnut',
+    data:{labels:['Saudável','Atenção','Crítico'],datasets:[{data:[d.health.ok,d.health.warn,d.health.crit],backgroundColor:[C.ok,C.warn,C.danger],borderColor:'#fff',borderWidth:3,hoverOffset:6}]},
+    options:{responsive:true,maintainAspectRatio:false,cutout:'66%',
+      plugins:{legend:{position:'bottom',labels:{boxWidth:10,boxHeight:10,usePointStyle:true,padding:14,font:{size:12}}},
+        tooltip:{backgroundColor:C.escuro,padding:11,cornerRadius:8,titleFont:{family:FONT_DISPLAY},callbacks:{label:c=>` ${c.label}: ${c.parsed} campanhas`}}}}
+  });
+}
+
+/* ===== Carregamento + polling ===== */
+async function load(announce){
+  let d;
+  try{
+    const r = await fetch('data.json?t=' + Date.now(), {cache:'no-store'});
+    if(!r.ok) throw new Error('sem data.json');
+    d = await r.json();
+  }catch(e){ d = FALLBACK; }
+  render(d);
+  if(announce) toast('Dados atualizados do Meta Ads','check-circle');
+}
+function manualSync(){
+  const els=[...document.querySelectorAll('.kpi .val')];
+  els.forEach((el,i)=>setTimeout(()=>{el.classList.add('flash');setTimeout(()=>el.classList.remove('flash'),900);},i*80));
+  load(true);
+}
+
+/* relógio "atualizado há" */
+setInterval(()=>{
+  if(!lastUpdated) return;
+  const min = Math.floor((Date.now()-lastUpdated)/60000);
+  document.getElementById('updAgo').textContent = min<1?'agora':(min<60?`há ${min}min`:`há ${Math.floor(min/60)}h`);
+},30000);
+
+/* respiração visual (pulso, não altera números reais) */
+setInterval(()=>{
+  const els=[...document.querySelectorAll('.kpi .val')];
+  if(!els.length) return;
+  const el=els[Math.floor(Math.random()*els.length)];
+  el.classList.add('flash'); setTimeout(()=>el.classList.remove('flash'),900);
+},2600);
+
+/* polling do data.json a cada 5 min — painel aberto se atualiza sozinho */
+load(false);
+setInterval(()=>load(false), 5*60*1000);
+</script>
+</body>
+</html>

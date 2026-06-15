@@ -1,0 +1,56 @@
+/* ============================================================
+   design-tokens.css — DUNAS Café · fonte única de verdade
+   Reutilizável em qualquer projeto (HTML, React, Next, etc.)
+   Importe no <head> e use as vars via var(--token).
+   Regra de marca: 60% claro · 30% texto/estrutura · 10% acento.
+   NUNCA substituir a paleta sem pedido explícito.
+   ============================================================ */
+
+:root {
+  /* ---- Paleta DUNAS Café (nomes semânticos) ---- */
+  --dunas-bg-dark: #2a1a0e;   /* escuro  — sidebar, CTAs, badges */
+  --dunas-brown:   #6b4530;   /* marrom  — acentos, datasets */
+  --dunas-beige:   #c4a882;   /* dourado — destaques, eyebrows */
+  --dunas-cream:   #ede0d0;   /* creme   — texto sobre escuro */
+
+  /* ---- Aliases legados (mantêm compatibilidade com o HTML) ---- */
+  --dunas-escuro:  var(--dunas-bg-dark);
+  --dunas-marrom:  var(--dunas-brown);
+  --dunas-dourado: var(--dunas-beige);
+  --dunas-creme:   var(--dunas-cream);
+
+  /* ---- Derivados funcionais ---- */
+  --bg:        #faf6f0;  /* fundo da página: creme quase-branco, NUNCA #fff */
+  --surface:   #ffffff;  /* cards */
+  --surface-2: #f5ede2;  /* hover, linhas zebradas */
+  --border:    #e4d7c5;  /* bordas sutis */
+  --text:      #2a1a0e;
+  --text-muted:#8a7560;
+
+  /* ---- Cores semânticas (terrosas, NÃO os defaults genéricos) ---- */
+  --ok:     #5d8a4e;   /* verde-oliva  (em vez de #10b981) */
+  --warn:   #c2912e;   /* âmbar tostado (em vez de #f59e0b) */
+  --danger: #b5543a;   /* terracota    (em vez de #ef4444) */
+  /* aliases */
+  --success: var(--ok);
+  --warning: var(--warn);
+
+  /* ---- Tipografia (máx. 2 famílias renderizadas: display + body) ---- */
+  --font-display: 'Sora', sans-serif;        /* títulos + KPIs, 600/700 */
+  --font-body:    'Inter', sans-serif;        /* corpo, 400/500/600 */
+  --font-mono:    'Fira Code', monospace;     /* token p/ reuso futuro —
+                                                 NÃO carregado neste painel */
+
+  /* ---- Espaçamento (escala de 8; xs=4 é o único meio-passo) ---- */
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
+  --spacing-xl: 32px;
+
+  /* ---- Raio & sombra ---- */
+  --radius:    12px;
+  --radius-sm: 8px;
+  --radius-full: 99px;
+  --shadow: 0 1px 3px rgba(42,26,14,.06), 0 4px 16px rgba(42,26,14,.05);
+}
