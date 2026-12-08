@@ -1,37 +1,54 @@
 {
   "account": "CA · Keep Nomad",
-  "window": "8–14 jun 2026 (últimos 7 dias)",
-  "updated_at": "2026-06-15T23:35:38Z",
+  "window": "01/12 – 07/12/2026 (últimos 7 dias)",
+  "updated_at": "2026-12-08T06:00:00Z",
   "kpis": [
-    {"label": "Investimento · 7d", "icon": "wallet", "pre": "R$", "val": "24.487", "suf": "", "ctx": "~R$ 3.498/dia", "ctxClass": "flat", "ctxIcon": "calendar-days"},
-    {"label": "Leads qualif.", "icon": "user-check", "pre": "", "val": "7.401", "suf": "", "ctx": "50% de 14.801 contatos", "ctxClass": "flat", "ctxIcon": "filter"},
-    {"label": "CPL real", "icon": "user-plus", "pre": "R$", "val": "3,31", "suf": "", "ctx": "qualif. por origem website", "ctxClass": "up", "ctxIcon": "check"},
-    {"label": "CTR médio", "icon": "mouse-pointer-click", "pre": "", "val": "2,88", "suf": "%", "ctx": "média 7 dias", "ctxClass": "flat", "ctxIcon": "minus"},
-    {"label": "CPC médio", "icon": "coins", "pre": "R$", "val": "0,20", "suf": "", "ctx": "custo por clique", "ctxClass": "up", "ctxIcon": "trending-down"},
-    {"label": "Impressões", "icon": "eye", "pre": "", "val": "4,37", "suf": "M", "ctx": "125.523 cliques", "ctxClass": "flat", "ctxIcon": "users"}
+    {"label": "Investimento · 7d", "icon": "wallet", "pre": "R$", "val": "414,20", "suf": "", "ctx": "~R$ 59,17/dia", "ctxClass": "flat", "ctxIcon": "calendar-days"},
+    {"label": "Leads qualif.", "icon": "user-check", "pre": "", "val": "80", "suf": "", "ctx": "50% de 160 contatos", "ctxClass": "flat", "ctxIcon": "filter"},
+    {"label": "CPL real", "icon": "user-plus", "pre": "R$", "val": "5,18", "suf": "", "ctx": "qualif. por origem website", "ctxClass": "up", "ctxIcon": "check"},
+    {"label": "CTR médio", "icon": "mouse-pointer-click", "pre": "", "val": "6,19", "suf": "%", "ctx": "média 7 dias", "ctxClass": "flat", "ctxIcon": "minus"},
+    {"label": "CPC médio", "icon": "coins", "pre": "R$", "val": "0,61", "suf": "", "ctx": "custo por clique", "ctxClass": "up", "ctxIcon": "trending-down"},
+    {"label": "Impressões", "icon": "eye", "pre": "", "val": "0,01", "suf": "M", "ctx": "674 cliques", "ctxClass": "flat", "ctxIcon": "users"}
   ],
   "daily": {
-    "labels": ["8/6", "9/6", "10/6", "11/6", "12/6", "13/6", "14/6"],
-    "spend": [2920.72, 2690.14, 3578.04, 3926.35, 3184.28, 3562.48, 4625.41],
-    "clicks": [17221, 15427, 18674, 19491, 15548, 17632, 21530]
+    "labels": ["1/12", "2/12", "3/12", "4/12", "5/12", "6/12", "7/12"],
+    "spend": [64.05, 55.70, 49.54, 54.26, 50.85, 73.64, 66.16],
+    "clicks": [102, 90, 91, 85, 69, 123, 114]
   },
-  "health": {"ok": 4, "warn": 3, "crit": 1},
+  "health": {"ok": 23, "warn": 2, "crit": 0},
   "campaigns": [
-    {"nm": "W23 · Várias Cidades", "src": "Captação · Leads", "pf": "meta", "st": "ok", "spend": "R$ 10.274", "cpl": "R$ 3,05", "leads": "3.365"},
-    {"nm": "W22 · Nova LP (orç. reduzido)", "src": "Captação · Leads", "pf": "meta", "st": "ok", "spend": "R$ 6.788", "cpl": "R$ 2,77", "leads": "2.454"},
-    {"nm": "W22 · Nova LP (cópia)", "src": "Captação · Leads", "pf": "meta", "st": "warn", "spend": "R$ 4.466", "cpl": "R$ 4,28", "leads": "1.043"},
-    {"nm": "W23 · Várias Cidades V2", "src": "Captação · Leads", "pf": "meta", "st": "ok", "spend": "R$ 1.441", "cpl": "R$ 3,37", "leads": "427"},
-    {"nm": "W24 · Jakarta + Outras", "src": "Captação · Forms", "pf": "meta", "st": "crit", "spend": "R$ 990", "cpl": "R$ 247,43", "leads": "4"},
-    {"nm": "W24 · Jakarta (cópia)", "src": "Captação · Forms", "pf": "meta", "st": "warn", "spend": "R$ 383", "cpl": "R$ 4,11", "leads": "93"},
-    {"nm": "Instagram · Tráfego", "src": "Tráfego · W21", "pf": "meta", "st": "ok", "spend": "R$ 76", "cpl": "—", "leads": "—"},
-    {"nm": "W23 · Várias Cidades (cópia)", "src": "Captação · Leads", "pf": "meta", "st": "warn", "spend": "R$ 70", "cpl": "R$ 4,69", "leads": "15"}
+    {"nm": "BR · Quiz Set/26", "src": "Captação · Leads", "pf": "meta", "st": "warn", "spend": "R$ 207", "cpl": "R$ 4,14", "leads": "50"},
+    {"nm": "BR · Quiz Set/26 Teste A/B", "src": "Captação · Leads", "pf": "meta", "st": "warn", "spend": "R$ 207", "cpl": "R$ 6,90", "leads": "30"},
+    {"nm": "MX · Low Ticket Isolado", "src": "Captação · Vendas", "pf": "meta", "st": "ok", "spend": "R$ 0", "cpl": "—", "leads": "—"},
+    {"nm": "MX · Low Ticket", "src": "Captação · Vendas", "pf": "meta", "st": "ok", "spend": "R$ 0", "cpl": "—", "leads": "—"},
+    {"nm": "MX · Leads Interesses Pag A", "src": "Captação · Leads", "pf": "meta", "st": "ok", "spend": "R$ 0", "cpl": "—", "leads": "—"},
+    {"nm": "MX · Leads LP B V2", "src": "Captação · Leads", "pf": "meta", "st": "ok", "spend": "R$ 0", "cpl": "—", "leads": "—"},
+    {"nm": "MX · Leads V2", "src": "Captação · Leads", "pf": "meta", "st": "ok", "spend": "R$ 0", "cpl": "—", "leads": "—"},
+    {"nm": "MX · Leads LP B", "src": "Captação · Leads", "pf": "meta", "st": "ok", "spend": "R$ 0", "cpl": "—", "leads": "—"},
+    {"nm": "MX · Leads Interesses", "src": "Captação · Leads", "pf": "meta", "st": "ok", "spend": "R$ 0", "cpl": "—", "leads": "—"},
+    {"nm": "BR · Quiz V4 Ago/26", "src": "Captação · Leads", "pf": "meta", "st": "ok", "spend": "R$ 0", "cpl": "—", "leads": "—"},
+    {"nm": "BR · Quiz V3", "src": "Captação · Leads", "pf": "meta", "st": "ok", "spend": "R$ 0", "cpl": "—", "leads": "—"},
+    {"nm": "BR · Quiz V2", "src": "Captação · Leads", "pf": "meta", "st": "ok", "spend": "R$ 0", "cpl": "—", "leads": "—"},
+    {"nm": "BR · Quiz Cópia", "src": "Captação · Leads", "pf": "meta", "st": "ok", "spend": "R$ 0", "cpl": "—", "leads": "—"},
+    {"nm": "BR · Quiz V1", "src": "Captação · Leads", "pf": "meta", "st": "ok", "spend": "R$ 0", "cpl": "—", "leads": "—"},
+    {"nm": "ID · W29 LP Vídeo JAC+Cidades", "src": "Captação · Leads", "pf": "meta", "st": "ok", "spend": "R$ 0", "cpl": "—", "leads": "—"},
+    {"nm": "ID · W27 LP Form", "src": "Captação · Leads", "pf": "meta", "st": "ok", "spend": "R$ 0", "cpl": "—", "leads": "—"},
+    {"nm": "ID · W27 LP Botão", "src": "Captação · Leads", "pf": "meta", "st": "ok", "spend": "R$ 0", "cpl": "—", "leads": "—"},
+    {"nm": "ID · W27 LP Vídeo", "src": "Captação · Leads", "pf": "meta", "st": "ok", "spend": "R$ 0", "cpl": "—", "leads": "—"},
+    {"nm": "ID · W27 LP Botão JAC", "src": "Captação · Leads", "pf": "meta", "st": "ok", "spend": "R$ 0", "cpl": "—", "leads": "—"},
+    {"nm": "ID · W27 LP Vídeo JAC", "src": "Captação · Leads", "pf": "meta", "st": "ok", "spend": "R$ 0", "cpl": "—", "leads": "—"},
+    {"nm": "BR · LP Captação V1", "src": "Captação · Leads", "pf": "meta", "st": "ok", "spend": "R$ 0", "cpl": "—", "leads": "—"},
+    {"nm": "ID · W25 LP Botão F3", "src": "Captação · Leads", "pf": "meta", "st": "ok", "spend": "R$ 0", "cpl": "—", "leads": "—"},
+    {"nm": "ID · W25 LP Botão", "src": "Captação · Leads", "pf": "meta", "st": "ok", "spend": "R$ 0", "cpl": "—", "leads": "—"},
+    {"nm": "ID · W25 LP Vídeo Jun18", "src": "Captação · Leads", "pf": "meta", "st": "ok", "spend": "R$ 0", "cpl": "—", "leads": "—"},
+    {"nm": "ID · W25 LP Vídeo Jun11", "src": "Captação · Leads", "pf": "meta", "st": "ok", "spend": "R$ 0", "cpl": "—", "leads": "—"}
   ],
   "creatives": [
-    {"t": "VID-54 · 40s", "meta": "W22 · Captação", "ctr": "2,33%", "cpl": "R$ 2,66", "ic": "video", "live": true},
-    {"t": "VID-69 · 60s", "meta": "W23 · Captação", "ctr": "4,07%", "cpl": "R$ 2,72", "ic": "video", "live": true},
-    {"t": "VID-35 · script 6", "meta": "W21 · Captação", "ctr": "3,06%", "cpl": "R$ 4,14", "ic": "video", "live": false},
-    {"t": "VID-40 · script 11", "meta": "W21 · Captação", "ctr": "3,95%", "cpl": "R$ 4,52", "ic": "video", "live": false},
-    {"t": "VID-72 · 90s", "meta": "W23 · Captação", "ctr": "2,72%", "cpl": "R$ 3,02", "ic": "video", "live": false},
-    {"t": "VID-68 · 50s", "meta": "W23 · Captação", "ctr": "3,04%", "cpl": "R$ 3,08", "ic": "video", "live": false}
+    {"t": "CR_001 · Quiz BR", "meta": "Set/26 · Website Leads", "ctr": "6,22%", "cpl": "R$ 4,08", "ic": "video", "live": true},
+    {"t": "CR_001 · Quiz Teste A/B", "meta": "Teste A/B · Set/26", "ctr": "6,31%", "cpl": "R$ 6,75", "ic": "video", "live": true},
+    {"t": "CR_003 · Quiz", "meta": "Teste A/B · Set/26", "ctr": "5,08%", "cpl": "—", "ic": "video", "live": false},
+    {"t": "CR_003 · Quiz v2", "meta": "Set/26 · Website Leads", "ctr": "0,00%", "cpl": "—", "ic": "video", "live": false},
+    {"t": "CR_004 · Quiz", "meta": "Teste A/B · Set/26", "ctr": "2,04%", "cpl": "R$ 1,37", "ic": "video", "live": false},
+    {"t": "CR_002 · Quiz", "meta": "Set/26 · Website Leads", "ctr": "3,33%", "cpl": "—", "ic": "video", "live": false}
   ]
 }
