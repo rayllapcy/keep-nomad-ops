@@ -1,15 +1,15 @@
 {
   "account": "CA · Keep Nomad",
   "window": "02/12 – 08/12/2026 (últimos 7 dias)",
-  "updated_at": "2026-12-09T11:19:04Z",
+  "updated_at": "2026-12-09T12:19:49Z",
   "kpis": [
     {
       "label": "Investimento · 7d",
       "icon": "wallet",
       "pre": "R$",
-      "val": "401,06",
+      "val": "401,09",
       "suf": "",
-      "ctx": "~R$ 57,29/dia",
+      "ctx": "~R$ 57,30/dia",
       "ctxClass": "flat",
       "ctxIcon": "calendar-days"
     },
@@ -66,7 +66,7 @@
   ],
   "daily": {
     "labels": ["2/12", "3/12", "4/12", "5/12", "6/12", "7/12", "8/12"],
-    "spend": [55.70, 49.54, 54.26, 50.85, 73.64, 66.26, 50.81],
+    "spend": [55.70, 49.54, 54.26, 50.85, 73.64, 66.26, 50.84],
     "clicks": [90, 91, 85, 69, 123, 114, 76]
   },
   "health": { "ok": 23, "warn": 2, "crit": 0 },
@@ -308,15 +308,15 @@
     },
     {
       "t": "CR_001 · Quiz (Teste A/B)",
-      "meta": "Set/26 · Leads",
-      "ctr": "6,56%",
+      "meta": "Set/26 · A/B",
+      "ctr": "6,55%",
       "cpl": "R$ 6,49",
       "ic": "video",
       "live": true
     },
     {
       "t": "CR_004 · Quiz",
-      "meta": "Set/26 · Leads",
+      "meta": "Set/26 · A/B",
       "ctr": "1,82%",
       "cpl": "R$ 1,54",
       "ic": "video",
@@ -324,7 +324,7 @@
     },
     {
       "t": "CR_003 · Quiz (Var. A)",
-      "meta": "Set/26 · Leads",
+      "meta": "Set/26 · A/B",
       "ctr": "0,00%",
       "cpl": "—",
       "ic": "video",
@@ -332,7 +332,7 @@
     },
     {
       "t": "CR_002 · Quiz",
-      "meta": "Set/26 · Leads",
+      "meta": "Set/26 · A/B",
       "ctr": "4,76%",
       "cpl": "—",
       "ic": "video",
@@ -340,7 +340,7 @@
     },
     {
       "t": "CR_003 · Quiz (Var. B)",
-      "meta": "Set/26 · Leads",
+      "meta": "Set/26 · A/B",
       "ctr": "0,00%",
       "cpl": "—",
       "ic": "video",
