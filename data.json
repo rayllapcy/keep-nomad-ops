@@ -1,7 +1,7 @@
 {
   "account": "CA · Keep Nomad",
   "window": "02/12 – 08/12 (últimos 7 dias)",
-  "updated_at": "2026-12-09T07:19:30Z",
+  "updated_at": "2026-12-09T08:19:13Z",
   "kpis": [
     {"label":"Investimento · 7d","icon":"wallet","pre":"R$","val":"401,05","suf":"","ctx":"~R$ 57,29/dia","ctxClass":"flat","ctxIcon":"calendar-days"},
     {"label":"Leads qualif.","icon":"user-check","pre":"","val":"78","suf":"","ctx":"50% de 156 contatos","ctxClass":"flat","ctxIcon":"filter"},
@@ -44,11 +44,11 @@
     {"nm":"W25 ID · LP Video v1",         "src":"Captação · Contatos",   "pf":"meta","st":"ok",  "spend":"R$ 0",  "cpl":"—",       "leads":"—"}
   ],
   "creatives": [
-    {"t":"CR_001 · Quiz Set/26",     "meta":"W49 · Captação","ctr":"6,05%","cpl":"R$ 4,16","ic":"image","live":true},
-    {"t":"CR_001 · Quiz Set/26 A/B", "meta":"W49 · Captação","ctr":"6,56%","cpl":"R$ 6,49","ic":"image","live":true},
-    {"t":"CR_004 · Quiz Set/26 A/B", "meta":"W49 · Captação","ctr":"1,82%","cpl":"R$ 1,54","ic":"image","live":false},
-    {"t":"CR_003 · Quiz Set/26 A/B", "meta":"W49 · Captação","ctr":"0,00%","cpl":"—",       "ic":"image","live":false},
-    {"t":"CR_002 · Quiz Set/26 A/B", "meta":"W49 · Captação","ctr":"4,76%","cpl":"—",       "ic":"image","live":false},
-    {"t":"CR_003 · Quiz Set/26",     "meta":"W49 · Captação","ctr":"0,00%","cpl":"—",       "ic":"image","live":false}
+    {"t":"CR_001 · Quiz Set/26",     "meta":"W50 · Captação","ctr":"6,05%","cpl":"R$ 4,16","ic":"image","live":true},
+    {"t":"CR_001 · Quiz Set/26 A/B", "meta":"W50 · Captação","ctr":"6,56%","cpl":"R$ 6,49","ic":"image","live":true},
+    {"t":"CR_004 · Quiz Set/26 A/B", "meta":"W50 · Captação","ctr":"1,82%","cpl":"R$ 1,54","ic":"image","live":false},
+    {"t":"CR_003 · Quiz Set/26 A/B", "meta":"W50 · Captação","ctr":"0,00%","cpl":"—",       "ic":"image","live":false},
+    {"t":"CR_002 · Quiz Set/26 A/B", "meta":"W50 · Captação","ctr":"4,76%","cpl":"—",       "ic":"image","live":false},
+    {"t":"CR_003 · Quiz Set/26",     "meta":"W50 · Captação","ctr":"0,00%","cpl":"—",       "ic":"image","live":false}
   ]
 }
