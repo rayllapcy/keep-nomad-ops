@@ -1,350 +1,54 @@
 {
   "account": "CA · Keep Nomad",
-  "window": "02/12 – 08/12/2026 (últimos 7 dias)",
-  "updated_at": "2026-12-09T15:20:36Z",
+  "window": "02/12 a 08/12/2026 (últimos 7 dias)",
+  "updated_at": "2026-12-09T16:21:28Z",
   "kpis": [
-    {
-      "label": "Investimento · 7d",
-      "icon": "wallet",
-      "pre": "R$",
-      "val": "401,10",
-      "suf": "",
-      "ctx": "~R$ 57,30/dia",
-      "ctxClass": "flat",
-      "ctxIcon": "calendar-days"
-    },
-    {
-      "label": "Leads qualif.",
-      "icon": "user-check",
-      "pre": "",
-      "val": "78",
-      "suf": "",
-      "ctx": "50% de 156 contatos",
-      "ctxClass": "flat",
-      "ctxIcon": "filter"
-    },
-    {
-      "label": "CPL real",
-      "icon": "user-plus",
-      "pre": "R$",
-      "val": "5,14",
-      "suf": "",
-      "ctx": "qualif. por origem website",
-      "ctxClass": "up",
-      "ctxIcon": "check"
-    },
-    {
-      "label": "CTR médio",
-      "icon": "mouse-pointer-click",
-      "pre": "",
-      "val": "6,16",
-      "suf": "%",
-      "ctx": "média 7 dias",
-      "ctxClass": "flat",
-      "ctxIcon": "minus"
-    },
-    {
-      "label": "CPC médio",
-      "icon": "coins",
-      "pre": "R$",
-      "val": "0,62",
-      "suf": "",
-      "ctx": "custo por clique",
-      "ctxClass": "up",
-      "ctxIcon": "trending-down"
-    },
-    {
-      "label": "Impressões",
-      "icon": "eye",
-      "pre": "",
-      "val": "0,01",
-      "suf": "M",
-      "ctx": "648 cliques",
-      "ctxClass": "flat",
-      "ctxIcon": "users"
-    }
+    {"label":"Investimento · 7d","icon":"wallet","pre":"R$","val":"401,10","suf":"","ctx":"~R$ 57,30/dia","ctxClass":"flat","ctxIcon":"calendar-days"},
+    {"label":"Leads qualif.","icon":"user-check","pre":"","val":"78","suf":"","ctx":"50% de 156 contatos","ctxClass":"flat","ctxIcon":"filter"},
+    {"label":"CPL real","icon":"user-plus","pre":"R$","val":"5,14","suf":"","ctx":"qualif. por origem website","ctxClass":"up","ctxIcon":"check"},
+    {"label":"CTR médio","icon":"mouse-pointer-click","pre":"","val":"6,16","suf":"%","ctx":"média 7 dias","ctxClass":"flat","ctxIcon":"minus"},
+    {"label":"CPC médio","icon":"coins","pre":"R$","val":"0,62","suf":"","ctx":"custo por clique","ctxClass":"up","ctxIcon":"trending-down"},
+    {"label":"Impressões","icon":"eye","pre":"","val":"0,01","suf":"M","ctx":"648 cliques","ctxClass":"flat","ctxIcon":"users"}
   ],
   "daily": {
-    "labels": ["2/12", "3/12", "4/12", "5/12", "6/12", "7/12", "8/12"],
-    "spend": [55.70, 49.54, 54.26, 50.85, 73.64, 66.26, 50.85],
-    "clicks": [90, 91, 85, 69, 123, 114, 76]
+    "labels":["2/12","3/12","4/12","5/12","6/12","7/12","8/12"],
+    "spend":[55.70,49.54,54.26,50.85,73.64,66.26,50.85],
+    "clicks":[90,91,85,69,123,114,76]
   },
-  "health": { "ok": 23, "warn": 2, "crit": 0 },
+  "health": {"ok":23,"warn":2,"crit":0},
   "campaigns": [
-    {
-      "nm": "BR · Quiz Set/26",
-      "src": "Captação · Leads (BR)",
-      "pf": "meta",
-      "st": "warn",
-      "spend": "R$ 202",
-      "cpl": "R$ 4,21",
-      "leads": "48"
-    },
-    {
-      "nm": "BR · Quiz Set/26 A/B",
-      "src": "Captação · Leads A/B (BR)",
-      "pf": "meta",
-      "st": "warn",
-      "spend": "R$ 199",
-      "cpl": "R$ 6,63",
-      "leads": "30"
-    },
-    {
-      "nm": "[MX] Low Ticket Isolado",
-      "src": "Venda · Low Ticket (MX)",
-      "pf": "meta",
-      "st": "ok",
-      "spend": "R$ 0",
-      "cpl": "—",
-      "leads": "—"
-    },
-    {
-      "nm": "[MX] Low Ticket",
-      "src": "Venda · Low Ticket (MX)",
-      "pf": "meta",
-      "st": "ok",
-      "spend": "R$ 0",
-      "cpl": "—",
-      "leads": "—"
-    },
-    {
-      "nm": "MX Leads Interesses PG A",
-      "src": "Captação · Leads (MX)",
-      "pf": "meta",
-      "st": "ok",
-      "spend": "R$ 0",
-      "cpl": "—",
-      "leads": "—"
-    },
-    {
-      "nm": "MX Leads LP B V2",
-      "src": "Captação · Leads (MX)",
-      "pf": "meta",
-      "st": "ok",
-      "spend": "R$ 0",
-      "cpl": "—",
-      "leads": "—"
-    },
-    {
-      "nm": "MX Leads Interesses V2",
-      "src": "Captação · Leads (MX)",
-      "pf": "meta",
-      "st": "ok",
-      "spend": "R$ 0",
-      "cpl": "—",
-      "leads": "—"
-    },
-    {
-      "nm": "MX Leads LP B",
-      "src": "Captação · Leads (MX)",
-      "pf": "meta",
-      "st": "ok",
-      "spend": "R$ 0",
-      "cpl": "—",
-      "leads": "—"
-    },
-    {
-      "nm": "MX Leads Interesses",
-      "src": "Captação · Leads (MX)",
-      "pf": "meta",
-      "st": "ok",
-      "spend": "R$ 0",
-      "cpl": "—",
-      "leads": "—"
-    },
-    {
-      "nm": "BR Quiz V4 Ago/26",
-      "src": "Captação · Leads (BR)",
-      "pf": "meta",
-      "st": "ok",
-      "spend": "R$ 0",
-      "cpl": "—",
-      "leads": "—"
-    },
-    {
-      "nm": "BR LP Mentoria Quiz V3",
-      "src": "Captação · Leads (BR)",
-      "pf": "meta",
-      "st": "ok",
-      "spend": "R$ 0",
-      "cpl": "—",
-      "leads": "—"
-    },
-    {
-      "nm": "BR LP Mentoria Quiz V2",
-      "src": "Captação · Leads (BR)",
-      "pf": "meta",
-      "st": "ok",
-      "spend": "R$ 0",
-      "cpl": "—",
-      "leads": "—"
-    },
-    {
-      "nm": "BR LP Mentoria Cópia",
-      "src": "Captação · Leads (BR)",
-      "pf": "meta",
-      "st": "ok",
-      "spend": "R$ 0",
-      "cpl": "—",
-      "leads": "—"
-    },
-    {
-      "nm": "BR LP Mentoria V1",
-      "src": "Captação · Leads (BR)",
-      "pf": "meta",
-      "st": "ok",
-      "spend": "R$ 0",
-      "cpl": "—",
-      "leads": "—"
-    },
-    {
-      "nm": "W29 · LP Video Jul",
-      "src": "Captação · Leads (BR)",
-      "pf": "meta",
-      "st": "ok",
-      "spend": "R$ 0",
-      "cpl": "—",
-      "leads": "—"
-    },
-    {
-      "nm": "W27 · Leads A/B F3 Form",
-      "src": "Captação · Leads (BR)",
-      "pf": "meta",
-      "st": "ok",
-      "spend": "R$ 0",
-      "cpl": "—",
-      "leads": "—"
-    },
-    {
-      "nm": "W27 · Leads A/B F2 Botão",
-      "src": "Captação · Leads (BR)",
-      "pf": "meta",
-      "st": "ok",
-      "spend": "R$ 0",
-      "cpl": "—",
-      "leads": "—"
-    },
-    {
-      "nm": "W27 · Leads A/B F2 Video",
-      "src": "Captação · Leads (BR)",
-      "pf": "meta",
-      "st": "ok",
-      "spend": "R$ 0",
-      "cpl": "—",
-      "leads": "—"
-    },
-    {
-      "nm": "W27 · Leads A/B F1 Botão",
-      "src": "Captação · Leads (BR)",
-      "pf": "meta",
-      "st": "ok",
-      "spend": "R$ 0",
-      "cpl": "—",
-      "leads": "—"
-    },
-    {
-      "nm": "W27 · Leads A/B F1 Video",
-      "src": "Captação · Leads (BR)",
-      "pf": "meta",
-      "st": "ok",
-      "spend": "R$ 0",
-      "cpl": "—",
-      "leads": "—"
-    },
-    {
-      "nm": "BR LP Mentoria Capt V1",
-      "src": "Captação · Leads (BR)",
-      "pf": "meta",
-      "st": "ok",
-      "spend": "R$ 0",
-      "cpl": "—",
-      "leads": "—"
-    },
-    {
-      "nm": "ID Capt Funil3 W25",
-      "src": "Captação · Leads (ID)",
-      "pf": "meta",
-      "st": "ok",
-      "spend": "R$ 0",
-      "cpl": "—",
-      "leads": "—"
-    },
-    {
-      "nm": "ID Capt Botão W25",
-      "src": "Captação · Leads (ID)",
-      "pf": "meta",
-      "st": "ok",
-      "spend": "R$ 0",
-      "cpl": "—",
-      "leads": "—"
-    },
-    {
-      "nm": "ID Capt Video Jun W25",
-      "src": "Captação · Leads (ID)",
-      "pf": "meta",
-      "st": "ok",
-      "spend": "R$ 0",
-      "cpl": "—",
-      "leads": "—"
-    },
-    {
-      "nm": "ID Capt Video Mai W25",
-      "src": "Captação · Leads (ID)",
-      "pf": "meta",
-      "st": "ok",
-      "spend": "R$ 0",
-      "cpl": "—",
-      "leads": "—"
-    }
+    {"nm":"Quiz Set. 2026","src":"Captação · Leads","pf":"meta","st":"warn","spend":"R$ 202","cpl":"R$ 4,21","leads":"48"},
+    {"nm":"Quiz Set. · A/B","src":"Captação · Leads","pf":"meta","st":"warn","spend":"R$ 198","cpl":"R$ 6,63","leads":"30"},
+    {"nm":"MX · Low Ticket (Isol.)","src":"MX · Venda Low Ticket","pf":"meta","st":"ok","spend":"R$ 0","cpl":"—","leads":"—"},
+    {"nm":"MX · Low Ticket","src":"MX · Venda Low Ticket","pf":"meta","st":"ok","spend":"R$ 0","cpl":"—","leads":"—"},
+    {"nm":"MX Select Out/26 · Pág A","src":"MX · Captação Leads","pf":"meta","st":"ok","spend":"R$ 0","cpl":"—","leads":"—"},
+    {"nm":"MX Select Out/26 · LP-B V2","src":"MX · Captação Leads","pf":"meta","st":"ok","spend":"R$ 0","cpl":"—","leads":"—"},
+    {"nm":"MX Select Out/26 · V2","src":"MX · Captação Leads","pf":"meta","st":"ok","spend":"R$ 0","cpl":"—","leads":"—"},
+    {"nm":"MX Select Out/26 · LP-B","src":"MX · Captação Leads","pf":"meta","st":"ok","spend":"R$ 0","cpl":"—","leads":"—"},
+    {"nm":"MX Select Out/26","src":"MX · Captação Leads","pf":"meta","st":"ok","spend":"R$ 0","cpl":"—","leads":"—"},
+    {"nm":"Quiz V4 Ago/26","src":"Captação · Leads","pf":"meta","st":"ok","spend":"R$ 0","cpl":"—","leads":"—"},
+    {"nm":"BR Quiz V3","src":"Captação · Leads","pf":"meta","st":"ok","spend":"R$ 0","cpl":"—","leads":"—"},
+    {"nm":"BR Quiz V2","src":"Captação · Leads","pf":"meta","st":"ok","spend":"R$ 0","cpl":"—","leads":"—"},
+    {"nm":"BR Quiz (Cópia)","src":"Captação · Leads","pf":"meta","st":"ok","spend":"R$ 0","cpl":"—","leads":"—"},
+    {"nm":"BR Quiz V1","src":"Captação · Leads","pf":"meta","st":"ok","spend":"R$ 0","cpl":"—","leads":"—"},
+    {"nm":"W29 · LP Vídeo JAC+Cidades","src":"Captação · Leads","pf":"meta","st":"ok","spend":"R$ 0","cpl":"—","leads":"—"},
+    {"nm":"W27 · LP Form A/B","src":"Captação · Leads","pf":"meta","st":"ok","spend":"R$ 0","cpl":"—","leads":"—"},
+    {"nm":"W27 · LP Botão A/B","src":"Captação · Leads","pf":"meta","st":"ok","spend":"R$ 0","cpl":"—","leads":"—"},
+    {"nm":"W27 · LP Vídeo A/B","src":"Captação · Leads","pf":"meta","st":"ok","spend":"R$ 0","cpl":"—","leads":"—"},
+    {"nm":"W27 · LP Botão F1 JAC","src":"Captação · Leads","pf":"meta","st":"ok","spend":"R$ 0","cpl":"—","leads":"—"},
+    {"nm":"W27 · LP Vídeo F1 JAC","src":"Captação · Leads","pf":"meta","st":"ok","spend":"R$ 0","cpl":"—","leads":"—"},
+    {"nm":"BR Captação V1","src":"Captação · Leads","pf":"meta","st":"ok","spend":"R$ 0","cpl":"—","leads":"—"},
+    {"nm":"ID W25 · LP Botão F3 A/B","src":"ID · Captação Leads","pf":"meta","st":"ok","spend":"R$ 0","cpl":"—","leads":"—"},
+    {"nm":"ID W25 · LP Botão A/B","src":"ID · Captação Leads","pf":"meta","st":"ok","spend":"R$ 0","cpl":"—","leads":"—"},
+    {"nm":"ID W25 · LP Vídeo (Jun18)","src":"ID · Captação Leads","pf":"meta","st":"ok","spend":"R$ 0","cpl":"—","leads":"—"},
+    {"nm":"ID W25 · LP Vídeo (Jun11)","src":"ID · Captação Leads","pf":"meta","st":"ok","spend":"R$ 0","cpl":"—","leads":"—"}
   ],
   "creatives": [
-    {
-      "t": "CR_001 · Quiz (Principal)",
-      "meta": "Set/26 · Leads",
-      "ctr": "6,05%",
-      "cpl": "R$ 4,16",
-      "ic": "video",
-      "live": true
-    },
-    {
-      "t": "CR_001 · Quiz (Teste A/B)",
-      "meta": "Set/26 · A/B",
-      "ctr": "6,55%",
-      "cpl": "R$ 6,49",
-      "ic": "video",
-      "live": true
-    },
-    {
-      "t": "CR_004 · Quiz",
-      "meta": "Set/26 · A/B",
-      "ctr": "1,82%",
-      "cpl": "R$ 1,54",
-      "ic": "video",
-      "live": false
-    },
-    {
-      "t": "CR_003 · Quiz (Var. A)",
-      "meta": "Set/26 · A/B",
-      "ctr": "0,00%",
-      "cpl": "—",
-      "ic": "video",
-      "live": false
-    },
-    {
-      "t": "CR_002 · Quiz",
-      "meta": "Set/26 · A/B",
-      "ctr": "4,76%",
-      "cpl": "—",
-      "ic": "video",
-      "live": false
-    },
-    {
-      "t": "CR_003 · Quiz (Var. B)",
-      "meta": "Set/26 · A/B",
-      "ctr": "0,00%",
-      "cpl": "—",
-      "ic": "video",
-      "live": false
-    }
+    {"t":"CR_001 · Quiz Set/26","meta":"Set/26 · Website Leads","ctr":"6,05%","cpl":"R$ 4,16","ic":"video","live":true},
+    {"t":"CR_001 · Quiz A/B","meta":"Set/26 · A/B Test","ctr":"6,55%","cpl":"R$ 6,49","ic":"video","live":true},
+    {"t":"CR_004 · Quiz A/B","meta":"Set/26 · A/B Test","ctr":"1,82%","cpl":"R$ 1,54","ic":"video","live":false},
+    {"t":"CR_003 · Quiz A/B","meta":"Set/26 · A/B Test","ctr":"0,00%","cpl":"—","ic":"video","live":false},
+    {"t":"CR_002 · Quiz A/B","meta":"Set/26 · A/B Test","ctr":"4,76%","cpl":"—","ic":"video","live":false},
+    {"t":"CR_003 · Quiz (Var.)","meta":"Set/26 · Variante","ctr":"0,00%","cpl":"—","ic":"video","live":false}
   ]
 }
