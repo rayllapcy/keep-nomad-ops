@@ -1,9 +1,9 @@
 {
   "account": "CA · Keep Nomad",
   "window": "02/12 – 08/12/2026 (últimos 7 dias)",
-  "updated_at": "2026-12-09T18:20:39Z",
+  "updated_at": "2026-12-09T19:19:19Z",
   "kpis": [
-    {"label":"Investimento · 7d","icon":"wallet","pre":"R$","val":"401,10","suf":"","ctx":"~R$ 57,30/dia","ctxClass":"flat","ctxIcon":"calendar-days"},
+    {"label":"Investimento · 7d","icon":"wallet","pre":"R$","val":"401,17","suf":"","ctx":"~R$ 57,31/dia","ctxClass":"flat","ctxIcon":"calendar-days"},
     {"label":"Leads qualif.","icon":"user-check","pre":"","val":"78","suf":"","ctx":"50% de 156 contatos","ctxClass":"flat","ctxIcon":"filter"},
     {"label":"CPL real","icon":"user-plus","pre":"R$","val":"5,14","suf":"","ctx":"qualif. por origem website","ctxClass":"up","ctxIcon":"check"},
     {"label":"CTR médio","icon":"mouse-pointer-click","pre":"","val":"6,16","suf":"%","ctx":"média 7 dias","ctxClass":"flat","ctxIcon":"minus"},
@@ -12,12 +12,12 @@
   ],
   "daily": {
     "labels": ["2/12","3/12","4/12","5/12","6/12","7/12","8/12"],
-    "spend": [55.70, 49.54, 54.26, 50.85, 73.64, 66.26, 50.85],
+    "spend": [55.70, 49.54, 54.26, 50.85, 73.64, 66.26, 50.92],
     "clicks": [90, 91, 85, 69, 123, 114, 76]
   },
   "health": {"ok":23,"warn":2,"crit":0},
   "campaigns": [
-    {"nm":"Quiz Set 2026 · BR","src":"Captação · Leads · BR","pf":"meta","st":"warn","spend":"R$ 202","cpl":"R$ 4,21","leads":"48"},
+    {"nm":"Quiz Set 2026 · BR","src":"Captação · Leads · BR","pf":"meta","st":"warn","spend":"R$ 202","cpl":"R$ 4,22","leads":"48"},
     {"nm":"Quiz Set · Teste A/B · BR","src":"Captação · Leads · BR","pf":"meta","st":"warn","spend":"R$ 199","cpl":"R$ 6,63","leads":"30"},
     {"nm":"Low Ticket Isolado · MX","src":"Venda · Low Ticket · MX","pf":"meta","st":"ok","spend":"R$ 0","cpl":"—","leads":"—"},
     {"nm":"Low Ticket · MX","src":"Venda · Low Ticket · MX","pf":"meta","st":"ok","spend":"R$ 0","cpl":"—","leads":"—"},
@@ -44,11 +44,11 @@
     {"nm":"LP Video V1 · W25 · ID","src":"Captação · Leads · ID","pf":"meta","st":"ok","spend":"R$ 0","cpl":"—","leads":"—"}
   ],
   "creatives": [
-    {"t":"CR_001_quiz · Captação BR","meta":"Set 26 · Leads · BR","ctr":"6,05%","cpl":"R$ 4,16","ic":"video","live":true},
-    {"t":"CR_001_quiz · Teste A/B","meta":"Set 26 · A/B · BR","ctr":"6,55%","cpl":"R$ 6,49","ic":"video","live":true},
-    {"t":"CR_004_quiz · A/B","meta":"Set 26 · A/B · BR","ctr":"1,82%","cpl":"R$ 1,54","ic":"video","live":false},
-    {"t":"CR_003_quiz · A/B","meta":"Set 26 · A/B · BR","ctr":"0,00%","cpl":"—","ic":"video","live":false},
-    {"t":"CR_002_quiz · A/B","meta":"Set 26 · A/B · BR","ctr":"4,76%","cpl":"—","ic":"video","live":false},
-    {"t":"CR_003_quiz · V2","meta":"Set 26 · A/B · BR","ctr":"0,00%","cpl":"—","ic":"video","live":false}
+    {"t":"CR_001 · Captação BR","meta":"Set 26 · Leads · BR","ctr":"6,05%","cpl":"R$ 4,16","ic":"video","live":true},
+    {"t":"CR_001 · Teste A/B","meta":"Set 26 · A/B · BR","ctr":"6,55%","cpl":"R$ 6,49","ic":"video","live":true},
+    {"t":"CR_004 · A/B","meta":"Set 26 · A/B · BR","ctr":"1,82%","cpl":"R$ 1,54","ic":"video","live":false},
+    {"t":"CR_003 · A/B","meta":"Set 26 · A/B · BR","ctr":"0,00%","cpl":"—","ic":"video","live":false},
+    {"t":"CR_002 · A/B","meta":"Set 26 · A/B · BR","ctr":"4,76%","cpl":"—","ic":"video","live":false},
+    {"t":"CR_003 · V2","meta":"Set 26 · A/B · BR","ctr":"0,00%","cpl":"—","ic":"video","live":false}
   ]
 }
