@@ -1,7 +1,7 @@
 {
   "account": "CA · Keep Nomad",
   "window": "3/12 – 9/12/2026 (últimos 7 dias)",
-  "updated_at": "2026-12-10T10:22:07Z",
+  "updated_at": "2026-12-10T11:20:36Z",
   "kpis": [
     {"label":"Investimento · 7d","icon":"wallet","pre":"R$","val":"412,33","suf":"","ctx":"~R$ 58,90/dia","ctxClass":"flat","ctxIcon":"calendar-days"},
     {"label":"Leads qualif.","icon":"user-check","pre":"","val":"80","suf":"","ctx":"50% de 160 contatos","ctxClass":"flat","ctxIcon":"filter"},
@@ -48,7 +48,7 @@
     {"t":"CR_001 · Quiz (A/B)","meta":"Set'26 · A/B","ctr":"6,71%","cpl":"R$ 6,14","ic":"video","live":true},
     {"t":"CR_004 · Quiz","meta":"Set'26 · A/B","ctr":"1,96%","cpl":"R$ 1,45","ic":"image","live":false},
     {"t":"CR_002 · Quiz","meta":"Set'26 · A/B","ctr":"5,13%","cpl":"—","ic":"image","live":false},
-    {"t":"CR_003 · Quiz (a)","meta":"Set'26 · A/B","ctr":"0,00%","cpl":"—","ic":"image","live":false},
+    {"t":"CR_003 · Quiz (a)","meta":"Set'26 · Leads","ctr":"0,00%","cpl":"—","ic":"image","live":false},
     {"t":"CR_003 · Quiz (b)","meta":"Set'26 · A/B","ctr":"0,00%","cpl":"—","ic":"image","live":false}
   ]
 }
