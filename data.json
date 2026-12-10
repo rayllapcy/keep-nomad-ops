@@ -1,7 +1,7 @@
 {
   "account": "CA · Keep Nomad",
-  "window": "02/12 – 08/12 (últimos 7 dias)",
-  "updated_at": "2026-12-10T00:19:47Z",
+  "window": "02/12 – 08/12/2026 (últimos 7 dias)",
+  "updated_at": "2026-12-10T14:00:00Z",
   "kpis": [
     {"label":"Investimento · 7d","icon":"wallet","pre":"R$","val":"401,17","suf":"","ctx":"~R$ 57,31/dia","ctxClass":"flat","ctxIcon":"calendar-days"},
     {"label":"Leads qualif.","icon":"user-check","pre":"","val":"78","suf":"","ctx":"50% de 156 contatos","ctxClass":"flat","ctxIcon":"filter"},
@@ -45,8 +45,8 @@
   ],
   "creatives": [
     {"t":"CR-001 · Quiz","meta":"Dez/26 · Leads BR","ctr":"6,05%","cpl":"R$ 4,16","ic":"video","live":true},
-    {"t":"CR-001 · Quiz A/B","meta":"Dez/26 · Leads BR","ctr":"6,55%","cpl":"R$ 6,60","ic":"video","live":true},
-    {"t":"CR-004 · Quiz","meta":"Dez/26 · Leads BR","ctr":"1,82%","cpl":"R$ 3,08","ic":"video","live":false},
+    {"t":"CR-001 · Quiz A/B","meta":"Dez/26 · Leads BR","ctr":"6,55%","cpl":"R$ 6,49","ic":"video","live":true},
+    {"t":"CR-004 · Quiz","meta":"Dez/26 · Leads BR","ctr":"1,82%","cpl":"R$ 1,54","ic":"video","live":false},
     {"t":"CR-003 · Quiz A/B","meta":"Dez/26 · Leads BR","ctr":"0,00%","cpl":"—","ic":"video","live":false},
     {"t":"CR-002 · Quiz A/B","meta":"Dez/26 · Leads BR","ctr":"4,76%","cpl":"—","ic":"video","live":false},
     {"t":"CR-003 · Quiz","meta":"Dez/26 · Leads BR","ctr":"0,00%","cpl":"—","ic":"video","live":false}
