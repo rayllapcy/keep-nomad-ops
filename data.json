@@ -1,14 +1,14 @@
 {
   "account": "CA · Keep Nomad",
   "window": "03/12 – 09/12/2026 (últimos 7 dias)",
-  "updated_at": "2026-12-10T14:00:00Z",
+  "updated_at": "2026-12-10T15:19:53Z",
   "kpis": [
     {"label":"Investimento · 7d","icon":"wallet","pre":"R$","val":"412,33","suf":"","ctx":"~R$ 58,90/dia","ctxClass":"flat","ctxIcon":"calendar-days"},
     {"label":"Leads qualif.","icon":"user-check","pre":"","val":"80","suf":"","ctx":"50% de 160 contatos","ctxClass":"flat","ctxIcon":"filter"},
     {"label":"CPL real","icon":"user-plus","pre":"R$","val":"5,15","suf":"","ctx":"qualif. por origem website","ctxClass":"up","ctxIcon":"check"},
     {"label":"CTR médio","icon":"mouse-pointer-click","pre":"","val":"6,35","suf":"%","ctx":"média 7 dias","ctxClass":"flat","ctxIcon":"minus"},
     {"label":"CPC médio","icon":"coins","pre":"R$","val":"0,62","suf":"","ctx":"custo por clique","ctxClass":"up","ctxIcon":"trending-down"},
-    {"label":"Impressões","icon":"eye","pre":"","val":"10,42","suf":"K","ctx":"662 cliques","ctxClass":"flat","ctxIcon":"users"}
+    {"label":"Impressões","icon":"eye","pre":"","val":"0,01","suf":"M","ctx":"662 cliques","ctxClass":"flat","ctxIcon":"users"}
   ],
   "daily": {
     "labels": ["3/12","4/12","5/12","6/12","7/12","8/12","9/12"],
@@ -17,8 +17,8 @@
   },
   "health": {"ok":23,"warn":2,"crit":0},
   "campaigns": [
-    {"nm":"Quiz Set'26 · A/B","src":"Captação · Leads","pf":"meta","st":"warn","spend":"R$ 206","cpl":"R$ 6,25","leads":"33"},
-    {"nm":"Quiz Set'26","src":"Captação · Leads","pf":"meta","st":"warn","spend":"R$ 206","cpl":"R$ 4,48","leads":"46"},
+    {"nm":"Quiz Set'26 · A/B","src":"Captação · Leads","pf":"meta","st":"warn","spend":"R$ 206","cpl":"R$ 6,06","leads":"34"},
+    {"nm":"Quiz Set'26","src":"Captação · Leads","pf":"meta","st":"warn","spend":"R$ 206","cpl":"R$ 4,39","leads":"47"},
     {"nm":"MX Low Ticket · Isolado","src":"Vendas · Low Ticket","pf":"meta","st":"ok","spend":"R$ 0","cpl":"—","leads":"—"},
     {"nm":"MX Low Ticket","src":"Vendas · Low Ticket","pf":"meta","st":"ok","spend":"R$ 0","cpl":"—","leads":"—"},
     {"nm":"MX Lead Select · PG A","src":"Captação · Leads","pf":"meta","st":"ok","spend":"R$ 0","cpl":"—","leads":"—"},
