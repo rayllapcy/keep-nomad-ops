@@ -1,7 +1,7 @@
 {
   "account": "CA · Keep Nomad",
   "window": "3/12 – 9/12/2026 (últimos 7 dias)",
-  "updated_at": "2026-12-10T08:20:04Z",
+  "updated_at": "2026-12-10T09:20:28Z",
   "kpis": [
     {"label":"Investimento · 7d","icon":"wallet","pre":"R$","val":"412,32","suf":"","ctx":"~R$ 58,90/dia","ctxClass":"flat","ctxIcon":"calendar-days"},
     {"label":"Leads qualif.","icon":"user-check","pre":"","val":"80","suf":"","ctx":"50% de 160 contatos","ctxClass":"flat","ctxIcon":"filter"},
