@@ -1,7 +1,7 @@
 {
   "account": "CA · Keep Nomad",
-  "window": "3/12 – 9/12/2026 (últimos 7 dias)",
-  "updated_at": "2026-12-10T11:20:36Z",
+  "window": "03/12 – 09/12/2026 (últimos 7 dias)",
+  "updated_at": "2026-12-10T12:00:00Z",
   "kpis": [
     {"label":"Investimento · 7d","icon":"wallet","pre":"R$","val":"412,33","suf":"","ctx":"~R$ 58,90/dia","ctxClass":"flat","ctxIcon":"calendar-days"},
     {"label":"Leads qualif.","icon":"user-check","pre":"","val":"80","suf":"","ctx":"50% de 160 contatos","ctxClass":"flat","ctxIcon":"filter"},
@@ -15,7 +15,7 @@
     "spend":  [49.54, 54.26, 50.85, 73.64, 66.26, 50.92, 66.86],
     "clicks": [91, 85, 69, 123, 114, 76, 104]
   },
-  "health": {"ok":0,"warn":2,"crit":0},
+  "health": {"ok":23,"warn":2,"crit":0},
   "campaigns": [
     {"nm":"Quiz Set'26 · A/B","src":"Captação · Leads","pf":"meta","st":"warn","spend":"R$ 206","cpl":"R$ 6,25","leads":"33"},
     {"nm":"Quiz Set'26","src":"Captação · Leads","pf":"meta","st":"warn","spend":"R$ 206","cpl":"R$ 4,48","leads":"46"},
