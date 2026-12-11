@@ -1,7 +1,7 @@
 {
   "account": "CA · Keep Nomad",
   "window": "03/12 a 09/12/2026 (últimos 7 dias)",
-  "updated_at": "2026-12-11T00:20:49Z",
+  "updated_at": "2026-12-11T01:22:00Z",
   "kpis": [
     {"label":"Investimento · 7d","icon":"wallet","pre":"R$","val":"412,33","suf":"","ctx":"~R$ 58,90/dia","ctxClass":"flat","ctxIcon":"calendar-days"},
     {"label":"Leads qualif.","icon":"user-check","pre":"","val":"80","suf":"","ctx":"50% de 160 contatos","ctxClass":"flat","ctxIcon":"filter"},
@@ -17,8 +17,8 @@
   },
   "health": {"ok":23,"warn":2,"crit":0},
   "campaigns": [
-    {"nm":"Quiz Set'26 · A/B","src":"Captação · Leads","pf":"meta","st":"warn","spend":"R$ 206","cpl":"R$ 6,06","leads":"34"},
-    {"nm":"Quiz Set'26","src":"Captação · Leads","pf":"meta","st":"warn","spend":"R$ 206","cpl":"R$ 4,39","leads":"47"},
+    {"nm":"Quiz Set'26 · A/B","src":"Captação · Leads","pf":"meta","st":"warn","spend":"R$ 206","cpl":"R$ 6,25","leads":"33"},
+    {"nm":"Quiz Set'26","src":"Captação · Leads","pf":"meta","st":"warn","spend":"R$ 206","cpl":"R$ 4,48","leads":"46"},
     {"nm":"MX Low Ticket · Isolado","src":"Vendas · Low Ticket","pf":"meta","st":"ok","spend":"R$ 0","cpl":"—","leads":"—"},
     {"nm":"MX Low Ticket","src":"Vendas · Low Ticket","pf":"meta","st":"ok","spend":"R$ 0","cpl":"—","leads":"—"},
     {"nm":"MX Lead Select · PG A","src":"Captação · Leads","pf":"meta","st":"ok","spend":"R$ 0","cpl":"—","leads":"—"},
