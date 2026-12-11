@@ -1,9 +1,9 @@
 {
   "account": "CA · Keep Nomad",
   "window": "04/12 a 10/12/2026 (últimos 7 dias)",
-  "updated_at": "2026-12-11T11:18:33Z",
+  "updated_at": "2026-12-11T16:00:00Z",
   "kpis": [
-    {"label":"Investimento · 7d","icon":"wallet","pre":"R$","val":"410,45","suf":"","ctx":"~R$ 58,64/dia","ctxClass":"flat","ctxIcon":"calendar-days"},
+    {"label":"Investimento · 7d","icon":"wallet","pre":"R$","val":"410,47","suf":"","ctx":"~R$ 58,64/dia","ctxClass":"flat","ctxIcon":"calendar-days"},
     {"label":"Leads qualif.","icon":"user-check","pre":"","val":"77","suf":"","ctx":"50% de 154 contatos","ctxClass":"flat","ctxIcon":"filter"},
     {"label":"CPL real","icon":"user-plus","pre":"R$","val":"5,33","suf":"","ctx":"qualif. por origem website","ctxClass":"up","ctxIcon":"check"},
     {"label":"CTR médio","icon":"mouse-pointer-click","pre":"","val":"6,26","suf":"%","ctx":"média 7 dias","ctxClass":"flat","ctxIcon":"minus"},
@@ -12,7 +12,7 @@
   ],
   "daily": {
     "labels": ["4/12","5/12","6/12","7/12","8/12","9/12","10/12"],
-    "spend": [54.26, 50.85, 73.64, 66.26, 50.92, 66.86, 47.66],
+    "spend": [54.26, 50.85, 73.64, 66.26, 50.92, 66.86, 47.68],
     "clicks": [85, 69, 123, 114, 76, 104, 65]
   },
   "health": {"ok":23,"warn":2,"crit":0},
