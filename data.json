@@ -1,7 +1,7 @@
 {
   "account": "CA · Keep Nomad",
   "window": "5/12 – 11/12/2026 (últimos 7 dias)",
-  "updated_at": "2026-12-12T11:20:09Z",
+  "updated_at": "2026-12-12T12:19:17Z",
   "kpis": [
     {"label":"Investimento · 7d","icon":"wallet","pre":"R$","val":"419,42","suf":"","ctx":"~R$ 59,92/dia","ctxClass":"flat","ctxIcon":"calendar-days"},
     {"label":"Leads qualif.","icon":"user-check","pre":"","val":"77","suf":"","ctx":"50% de 155 contatos","ctxClass":"flat","ctxIcon":"filter"},
@@ -22,7 +22,7 @@
     {"nm":"Quiz Set/26 · Plano de Voo","src":"Captação · Leads","pf":"meta","st":"warn","spend":"R$ 4","cpl":"R$ 4,31","leads":"1"}
   ],
   "creatives": [
-    {"t":"CR-001 · Quiz","meta":"Set/26 · Leads","ctr":"6,19%","cpl":"R$ 4,68","ic":"video","live":true},
+    {"t":"CR-001 · Quiz","meta":"Set/26 · Leads","ctr":"6,19%","cpl":"R$ 4,69","ic":"video","live":true},
     {"t":"CR-001 · Quiz (Teste)","meta":"Set/26 · A/B","ctr":"6,84%","cpl":"R$ 6,61","ic":"video","live":true},
     {"t":"CR-004 · Quiz","meta":"Set/26 · Teste","ctr":"2,38%","cpl":"R$ 1,35","ic":"video","live":false},
     {"t":"Plano de Voo · R5","meta":"Dez/26 · Novo","ctr":"0,00%","cpl":"—","ic":"video","live":false},
