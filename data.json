@@ -1,7 +1,7 @@
 {
   "account": "CA · Keep Nomad",
   "window": "04/12 a 10/12/2026 (últimos 7 dias)",
-  "updated_at": "2026-12-11T23:00:00Z",
+  "updated_at": "2026-12-12T00:19:37Z",
   "kpis": [
     {"label":"Investimento · 7d","icon":"wallet","pre":"R$","val":"410,53","suf":"","ctx":"~R$ 58,65/dia","ctxClass":"flat","ctxIcon":"calendar-days"},
     {"label":"Leads qualif.","icon":"user-check","pre":"","val":"77","suf":"","ctx":"50% de 154 contatos","ctxClass":"flat","ctxIcon":"filter"},
@@ -19,6 +19,7 @@
   "campaigns": [
     {"nm":"QUIZ A/B · Set/26","src":"Captação · Leads","pf":"meta","st":"warn","spend":"R$ 206","cpl":"R$ 6,25","leads":"33"},
     {"nm":"QUIZ · Set/26","src":"Captação · Leads","pf":"meta","st":"warn","spend":"R$ 204","cpl":"R$ 4,65","leads":"44"},
+    {"nm":"QUIZ A/B · Novos Criativos","src":"Captação · Leads","pf":"meta","st":"ok","spend":"R$ 0","cpl":"—","leads":"—"},
     {"nm":"MX · Low Ticket (isolado)","src":"Venda · Sales","pf":"meta","st":"ok","spend":"R$ 0","cpl":"—","leads":"—"},
     {"nm":"MX · Low Ticket","src":"Venda · Sales","pf":"meta","st":"ok","spend":"R$ 0","cpl":"—","leads":"—"},
     {"nm":"MX · Captação · Out/26 PG A","src":"Captação · Leads","pf":"meta","st":"ok","spend":"R$ 0","cpl":"—","leads":"—"},
@@ -40,8 +41,7 @@
     {"nm":"LP Captação V1","src":"Captação · Leads","pf":"meta","st":"ok","spend":"R$ 0","cpl":"—","leads":"—"},
     {"nm":"ID W25 · LP Botão · F3","src":"Captação · Leads","pf":"meta","st":"ok","spend":"R$ 0","cpl":"—","leads":"—"},
     {"nm":"ID W25 · LP Botão · A/B","src":"Captação · Leads","pf":"meta","st":"ok","spend":"R$ 0","cpl":"—","leads":"—"},
-    {"nm":"ID W25 · LP Video","src":"Captação · Leads","pf":"meta","st":"ok","spend":"R$ 0","cpl":"—","leads":"—"},
-    {"nm":"ID W24 · LP Video","src":"Captação · Leads","pf":"meta","st":"ok","spend":"R$ 0","cpl":"—","leads":"—"}
+    {"nm":"ID W25 · LP Video","src":"Captação · Leads","pf":"meta","st":"ok","spend":"R$ 0","cpl":"—","leads":"—"}
   ],
   "creatives": [
     {"t":"CR-001 · Quiz A/B","meta":"Set/26 · Leads A/B","ctr":"6,66%","cpl":"R$ 6,15","ic":"video","live":true},
