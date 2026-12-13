@@ -1,7 +1,7 @@
 {
   "account": "CA · Keep Nomad",
   "window": "5/12 – 11/12/2026 (últimos 7 dias)",
-  "updated_at": "2026-12-13T01:17:00Z",
+  "updated_at": "2026-12-13T02:17:00Z",
   "kpis": [
     {"label":"Investimento · 7d","icon":"wallet","pre":"R$","val":"419,53","suf":"","ctx":"~R$ 59,93/dia","ctxClass":"flat","ctxIcon":"calendar-days"},
     {"label":"Leads qualif.","icon":"user-check","pre":"","val":"78","suf":"","ctx":"50% de 155 contatos","ctxClass":"flat","ctxIcon":"filter"},
@@ -17,7 +17,7 @@
   },
   "health": {"ok":23,"warn":2,"crit":0},
   "campaigns": [
-    {"nm":"QUIZ Set · A/B","src":"Captação · Leads","pf":"meta","st":"warn","spend":"R$ 208","cpl":"R$ 6,49","leads":"32"},
+    {"nm":"QUIZ Set · A/B Teste","src":"Captação · Leads","pf":"meta","st":"warn","spend":"R$ 208","cpl":"R$ 6,49","leads":"32"},
     {"nm":"QUIZ Set · 2026","src":"Captação · Leads","pf":"meta","st":"warn","spend":"R$ 207","cpl":"R$ 4,61","leads":"45"},
     {"nm":"Plano de Voo · 11/12","src":"Captação · Leads","pf":"meta","st":"ok","spend":"R$ 4","cpl":"R$ 2,17","leads":"2"},
     {"nm":"MX Low Ticket · Isolado","src":"Tráfego · Vendas","pf":"meta","st":"ok","spend":"R$ 0","cpl":"—","leads":"—"},
