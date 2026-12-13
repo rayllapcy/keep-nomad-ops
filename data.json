@@ -1,7 +1,7 @@
 {
   "account": "CA · Keep Nomad",
   "window": "6/12 – 12/12/2026 (últimos 7 dias)",
-  "updated_at": "2026-12-13T06:17:00Z",
+  "updated_at": "2026-12-13T07:17:00Z",
   "kpis": [
     {"label":"Investimento · 7d","icon":"wallet","pre":"R$","val":"453,23","suf":"","ctx":"~R$ 64,75/dia","ctxClass":"flat","ctxIcon":"calendar-days"},
     {"label":"Leads qualif.","icon":"user-check","pre":"","val":"77","suf":"","ctx":"50% de 154 contatos","ctxClass":"flat","ctxIcon":"filter"},
@@ -44,11 +44,11 @@
     {"nm":"ID W25 · LP Video",            "src":"Captação · Leads",   "pf":"meta","st":"ok",  "spend":"R$ 0",  "cpl":"—",       "leads":"—"}
   ],
   "creatives": [
-    {"t":"CR-001 · Quiz",          "meta":"Set/26 · Leads",    "ctr":"6,03%","cpl":"R$ 4,72","ic":"image","live":true},
-    {"t":"CR-001 · Quiz A/B",      "meta":"Set/26 · Teste A/B","ctr":"6,81%","cpl":"R$ 7,38","ic":"image","live":true},
-    {"t":"Plano de Voo · Rot. 1",  "meta":"Dez/26 · Teste",    "ctr":"7,82%","cpl":"R$ 8,06","ic":"video","live":false},
-    {"t":"Plano de Voo · Rot. 2",  "meta":"Dez/26 · Teste",    "ctr":"5,26%","cpl":"R$ 8,87","ic":"video","live":false},
-    {"t":"Plano de Voo · Rot. 5",  "meta":"Dez/26 · Teste",    "ctr":"2,48%","cpl":"R$ 4,84","ic":"video","live":false},
-    {"t":"Plano de Voo · Rot. 4",  "meta":"Dez/26 · Teste",    "ctr":"2,86%","cpl":"R$ 4,50","ic":"video","live":false}
+    {"t":"CR-001 · Quiz",         "meta":"Set/26 · Leads",    "ctr":"6,03%","cpl":"R$ 4,72","ic":"image","live":true},
+    {"t":"CR-001 · Quiz A/B",     "meta":"Set/26 · Teste A/B","ctr":"6,81%","cpl":"R$ 7,38","ic":"image","live":true},
+    {"t":"Plano de Voo · Rot. 1", "meta":"Dez/26 · Teste",    "ctr":"7,82%","cpl":"R$ 8,06","ic":"video","live":false},
+    {"t":"Plano de Voo · Rot. 2", "meta":"Dez/26 · Teste",    "ctr":"5,26%","cpl":"R$ 8,87","ic":"video","live":false},
+    {"t":"Plano de Voo · Rot. 5", "meta":"Dez/26 · Teste",    "ctr":"2,48%","cpl":"R$ 4,84","ic":"video","live":false},
+    {"t":"Plano de Voo · Rot. 4", "meta":"Dez/26 · Teste",    "ctr":"2,86%","cpl":"R$ 4,50","ic":"video","live":false}
   ]
 }
