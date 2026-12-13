@@ -1,11 +1,11 @@
 {
   "account": "CA · Keep Nomad",
   "window": "5/12 – 11/12/2026 (últimos 7 dias)",
-  "updated_at": "2026-12-12T23:17:00Z",
+  "updated_at": "2026-12-13T00:17:00Z",
   "kpis": [
     {"label":"Investimento · 7d","icon":"wallet","pre":"R$","val":"419,53","suf":"","ctx":"~R$ 59,93/dia","ctxClass":"flat","ctxIcon":"calendar-days"},
-    {"label":"Leads qualif.","icon":"user-check","pre":"","val":"77","suf":"","ctx":"50% de 155 contatos","ctxClass":"flat","ctxIcon":"filter"},
-    {"label":"CPL real","icon":"user-plus","pre":"R$","val":"5,45","suf":"","ctx":"qualif. por origem website","ctxClass":"up","ctxIcon":"check"},
+    {"label":"Leads qualif.","icon":"user-check","pre":"","val":"78","suf":"","ctx":"50% de 155 contatos","ctxClass":"flat","ctxIcon":"filter"},
+    {"label":"CPL real","icon":"user-plus","pre":"R$","val":"5,38","suf":"","ctx":"qualif. por origem website","ctxClass":"up","ctxIcon":"check"},
     {"label":"CTR médio","icon":"mouse-pointer-click","pre":"","val":"6,36","suf":"%","ctx":"média 7 dias","ctxClass":"flat","ctxIcon":"minus"},
     {"label":"CPC médio","icon":"coins","pre":"R$","val":"0,65","suf":"","ctx":"custo por clique","ctxClass":"up","ctxIcon":"trending-down"},
     {"label":"Impressões","icon":"eye","pre":"","val":"0,01","suf":"M","ctx":"644 cliques","ctxClass":"flat","ctxIcon":"users"}
@@ -17,7 +17,7 @@
   },
   "health": {"ok":23,"warn":2,"crit":0},
   "campaigns": [
-    {"nm":"QUIZ Set · A/B","src":"Captação · Leads","pf":"meta","st":"warn","spend":"R$ 208","cpl":"R$ 6,70","leads":"31"},
+    {"nm":"QUIZ Set · A/B","src":"Captação · Leads","pf":"meta","st":"warn","spend":"R$ 208","cpl":"R$ 6,49","leads":"32"},
     {"nm":"QUIZ Set · 2026","src":"Captação · Leads","pf":"meta","st":"warn","spend":"R$ 207","cpl":"R$ 4,61","leads":"45"},
     {"nm":"Plano de Voo · 11/12","src":"Captação · Leads","pf":"meta","st":"ok","spend":"R$ 4","cpl":"R$ 2,17","leads":"2"},
     {"nm":"MX Low Ticket · Isolado","src":"Tráfego · Vendas","pf":"meta","st":"ok","spend":"R$ 0","cpl":"—","leads":"—"},
@@ -44,7 +44,7 @@
     {"nm":"W25 ID · LP Video","src":"Captação · Leads","pf":"meta","st":"ok","spend":"R$ 0","cpl":"—","leads":"—"}
   ],
   "creatives": [
-    {"t":"CR-001 · Quiz Leads","meta":"Dez · Captação Leads","ctr":"6,19%","cpl":"R$ 4,69","ic":"video","live":true},
+    {"t":"CR-001 · Quiz Leads","meta":"Dez · Captação Leads","ctr":"6,19%","cpl":"R$ 4,58","ic":"video","live":true},
     {"t":"CR-001 · Quiz A/B","meta":"Dez · A/B Quiz","ctr":"6,83%","cpl":"R$ 6,61","ic":"video","live":true},
     {"t":"CR-004 · Quiz A/B","meta":"Dez · A/B Quiz","ctr":"2,38%","cpl":"R$ 1,35","ic":"video","live":false},
     {"t":"Plano de Voo · Rot. 5","meta":"Dez · Novos Criativos","ctr":"0,00%","cpl":"—","ic":"video","live":false},
