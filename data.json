@@ -1,19 +1,19 @@
 {
   "account": "CA · Keep Nomad",
   "window": "06/12 – 12/12/2026 (últimos 7 dias)",
-  "updated_at": "2026-12-13T04:17:00Z",
+  "updated_at": "2026-12-13T05:17:00Z",
   "kpis": [
-    {"label":"Investimento · 7d","icon":"wallet","pre":"R$","val":"453,21","suf":"","ctx":"~R$ 64,74/dia","ctxClass":"flat","ctxIcon":"calendar-days"},
+    {"label":"Investimento · 7d","icon":"wallet","pre":"R$","val":"453,23","suf":"","ctx":"~R$ 64,75/dia","ctxClass":"flat","ctxIcon":"calendar-days"},
     {"label":"Leads qualif.","icon":"user-check","pre":"","val":"77","suf":"","ctx":"50% de 154 contatos","ctxClass":"flat","ctxIcon":"filter"},
     {"label":"CPL real","icon":"user-plus","pre":"R$","val":"5,89","suf":"","ctx":"qualif. por origem website","ctxClass":"up","ctxIcon":"check"},
     {"label":"CTR médio","icon":"mouse-pointer-click","pre":"","val":"6,23","suf":"%","ctx":"média 7 dias","ctxClass":"flat","ctxIcon":"minus"},
     {"label":"CPC médio","icon":"coins","pre":"R$","val":"0,68","suf":"","ctx":"custo por clique","ctxClass":"up","ctxIcon":"trending-down"},
-    {"label":"Impressões","icon":"eye","pre":"","val":"0,01","suf":"M","ctx":"668 cliques","ctxClass":"flat","ctxIcon":"users"}
+    {"label":"Impressões","icon":"eye","pre":"","val":"0,01","suf":"M","ctx":"669 cliques","ctxClass":"flat","ctxIcon":"users"}
   ],
   "daily": {
     "labels":["6/12","7/12","8/12","9/12","10/12","11/12","12/12"],
-    "spend":[73.64, 66.26, 50.92, 66.86, 47.83, 63.17, 84.53],
-    "clicks":[123, 114, 76, 104, 65, 93, 93]
+    "spend":[73.64, 66.26, 50.92, 66.86, 47.83, 63.17, 84.55],
+    "clicks":[123, 114, 76, 104, 65, 93, 94]
   },
   "health": {"ok":22,"warn":3,"crit":0},
   "campaigns": [
@@ -44,7 +44,7 @@
     {"nm":"ID · W25 LP Video","src":"Captação · Leads","pf":"meta","st":"ok","spend":"R$ 0","cpl":"—","leads":"—"}
   ],
   "creatives": [
-    {"t":"Quiz · Sep26","meta":"Set26 · Captação Leads","ctr":"6,01%","cpl":"R$ 4,72","ic":"image","live":true},
+    {"t":"Quiz · Sep26","meta":"Set26 · Captação Leads","ctr":"6,03%","cpl":"R$ 4,72","ic":"image","live":true},
     {"t":"Quiz · Sep26 | A/B","meta":"Set26 · Captação Leads A/B","ctr":"6,81%","cpl":"R$ 7,38","ic":"image","live":true},
     {"t":"Plano de Voo · R1","meta":"Dez26 · Captação Leads","ctr":"7,82%","cpl":"R$ 8,06","ic":"video","live":false},
     {"t":"Plano de Voo · R2","meta":"Dez26 · Captação Leads","ctr":"5,26%","cpl":"R$ 8,87","ic":"video","live":false},
