@@ -1,7 +1,7 @@
 {
   "account": "CA · Keep Nomad",
   "window": "7/12 – 13/12 (últimos 7 dias)",
-  "updated_at": "2026-12-14T16:17:00Z",
+  "updated_at": "2026-12-14T17:17:00Z",
   "kpis": [
     {"label":"Investimento · 7d","icon":"wallet","pre":"R$","val":"498,24","suf":"","ctx":"~R$ 71,18/dia","ctxClass":"flat","ctxIcon":"calendar-days"},
     {"label":"Leads qualif.","icon":"user-check","pre":"","val":"76","suf":"","ctx":"50% de 153 contatos","ctxClass":"flat","ctxIcon":"filter"},
@@ -44,11 +44,11 @@
     {"nm":"ID W25 · LP Vídeo",        "src":"Captação · Indonésia","pf":"meta","st":"ok",  "spend":"R$ 0",  "cpl":"—",       "leads":"—"}
   ],
   "creatives": [
-    {"t":"Quiz · CR001-A",    "meta":"Set 2026 · Leads","ctr":"5,83%","cpl":"R$ 4,94","ic":"video","live":true},
-    {"t":"Quiz · CR001-B",    "meta":"Set 2026 · A/B",  "ctr":"6,79%","cpl":"R$ 8,44","ic":"video","live":true},
-    {"t":"Plano de Voo · R2", "meta":"Dez 2026 · Leads","ctr":"4,29%","cpl":"R$ 8,16","ic":"video","live":false},
-    {"t":"Plano de Voo · R1", "meta":"Dez 2026 · Leads","ctr":"7,74%","cpl":"R$ 8,50","ic":"video","live":false},
-    {"t":"Plano de Voo · R5", "meta":"Dez 2026 · Leads","ctr":"2,22%","cpl":"R$ 10,82","ic":"video","live":false},
-    {"t":"Plano de Voo · R4", "meta":"Dez 2026 · Leads","ctr":"3,11%","cpl":"R$ 9,94","ic":"video","live":false}
+    {"t":"Quiz · CR001-A",       "meta":"Set 2026 · Leads","ctr":"5,83%","cpl":"R$ 4,94","ic":"video","live":true},
+    {"t":"Quiz · CR001-B",       "meta":"Set 2026 · A/B",  "ctr":"6,79%","cpl":"R$ 8,44","ic":"video","live":true},
+    {"t":"Plano de Voo · R2",    "meta":"Dez 2026 · Leads","ctr":"4,29%","cpl":"R$ 8,16","ic":"video","live":false},
+    {"t":"Plano de Voo · R1",    "meta":"Dez 2026 · Leads","ctr":"7,74%","cpl":"R$ 8,50","ic":"video","live":false},
+    {"t":"Plano de Voo · R5",    "meta":"Dez 2026 · Leads","ctr":"2,22%","cpl":"R$ 10,82","ic":"video","live":false},
+    {"t":"Plano de Voo · R4",    "meta":"Dez 2026 · Leads","ctr":"3,11%","cpl":"R$ 9,94","ic":"video","live":false}
   ]
 }
