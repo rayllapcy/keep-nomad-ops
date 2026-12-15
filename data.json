@@ -1,11 +1,11 @@
 {
   "account": "CA · Keep Nomad",
   "window": "8/12 – 14/12 (últimos 7 dias)",
-  "updated_at": "2026-12-15T20:21:00Z",
+  "updated_at": "2026-12-15T21:21:00Z",
   "kpis": [
     {"label":"Investimento · 7d","icon":"wallet","pre":"R$","val":"519,51","suf":"","ctx":"~R$ 74,22/dia","ctxClass":"flat","ctxIcon":"calendar-days"},
     {"label":"Leads qualif.","icon":"user-check","pre":"","val":"83","suf":"","ctx":"50% de 165 contatos","ctxClass":"flat","ctxIcon":"filter"},
-    {"label":"CPL real","icon":"user-plus","pre":"R$","val":"6,26","suf":"","ctx":"qualif. por origem website","ctxClass":"up","ctxIcon":"check"},
+    {"label":"CPL real","icon":"user-plus","pre":"R$","val":"6,25","suf":"","ctx":"qualif. por origem website","ctxClass":"up","ctxIcon":"check"},
     {"label":"CTR médio","icon":"mouse-pointer-click","pre":"","val":"5,87","suf":"%","ctx":"média 7 dias","ctxClass":"flat","ctxIcon":"minus"},
     {"label":"CPC médio","icon":"coins","pre":"R$","val":"0,71","suf":"","ctx":"custo por clique","ctxClass":"up","ctxIcon":"trending-down"},
     {"label":"Impressões","icon":"eye","pre":"","val":"0,01","suf":"M","ctx":"733 cliques","ctxClass":"flat","ctxIcon":"users"}
