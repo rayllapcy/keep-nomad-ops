@@ -1,7 +1,7 @@
 {
   "account": "CA · Keep Nomad",
   "window": "8/12 – 14/12 (últimos 7 dias)",
-  "updated_at": "2026-12-15T23:21:00Z",
+  "updated_at": "2026-12-16T00:21:00Z",
   "kpis": [
     {"label":"Investimento · 7d","icon":"wallet","pre":"R$","val":"519,52","suf":"","ctx":"~R$ 74,22/dia","ctxClass":"flat","ctxIcon":"calendar-days"},
     {"label":"Leads qualif.","icon":"user-check","pre":"","val":"83","suf":"","ctx":"50% de 165 contatos","ctxClass":"flat","ctxIcon":"filter"},
@@ -19,7 +19,7 @@
   "campaigns": [
     {"nm":"BR · Quiz Set'26","src":"Captação · Leads","pf":"meta","st":"warn","spend":"R$ 207","cpl":"R$ 5,05","leads":"41"},
     {"nm":"BR · Quiz Set'26 A/B","src":"Captação · Leads","pf":"meta","st":"warn","spend":"R$ 206","cpl":"R$ 7,37","leads":"28"},
-    {"nm":"BR · Quiz · PDV 11/12","src":"Captação · Leads","pf":"meta","st":"warn","spend":"R$ 106","cpl":"R$ 8,17","leads":"13"},
+    {"nm":"BR · PDV 11/12","src":"Captação · Leads","pf":"meta","st":"warn","spend":"R$ 106","cpl":"R$ 8,17","leads":"13"},
     {"nm":"MX · Low Ticket Isolado","src":"Conversão · Compras","pf":"meta","st":"ok","spend":"R$ 0","cpl":"—","leads":"—"},
     {"nm":"MX · Low Ticket","src":"Conversão · Compras","pf":"meta","st":"ok","spend":"R$ 0","cpl":"—","leads":"—"},
     {"nm":"MX · Leads Select Out'26 PG A","src":"Captação · Contatos","pf":"meta","st":"ok","spend":"R$ 0","cpl":"—","leads":"—"},
