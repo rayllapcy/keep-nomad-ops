@@ -1,7 +1,7 @@
 {
   "account": "CA · Keep Nomad",
   "window": "9/12–15/12/2026 (últimos 7 dias)",
-  "updated_at": "2026-12-16T17:21:00Z",
+  "updated_at": "2026-12-16T18:21:00Z",
   "kpis": [
     {"label":"Investimento · 7d","icon":"wallet","pre":"R$","val":"558,39","suf":"","ctx":"~R$ 79,77/dia","ctxClass":"flat","ctxIcon":"calendar-days"},
     {"label":"Leads qualif.","icon":"user-check","pre":"","val":"90","suf":"","ctx":"50% de 179 contatos","ctxClass":"flat","ctxIcon":"filter"},
@@ -19,7 +19,7 @@
   "campaigns": [
     {"nm":"Quiz Set'26 · Teste A/B","src":"Captação · Leads","pf":"meta","st":"warn","spend":"R$ 217","cpl":"R$ 6,77","leads":"32"},
     {"nm":"Quiz Set'26","src":"Captação · Leads","pf":"meta","st":"warn","spend":"R$ 208","cpl":"R$ 4,84","leads":"43"},
-    {"nm":"Quiz · Novos Criativos 11/12","src":"Captação · Leads","pf":"meta","st":"warn","spend":"R$ 133","cpl":"R$ 8,33","leads":"16"},
+    {"nm":"Quiz · Nov. Criativos 11/12","src":"Captação · Leads","pf":"meta","st":"warn","spend":"R$ 133","cpl":"R$ 8,33","leads":"16"},
     {"nm":"MX · Low Ticket Isolado","src":"Conversão · Vendas","pf":"meta","st":"ok","spend":"R$ 0","cpl":"—","leads":"—"},
     {"nm":"MX · Low Ticket","src":"Conversão · Vendas","pf":"meta","st":"ok","spend":"R$ 0","cpl":"—","leads":"—"},
     {"nm":"MX Lead Captação Int. 10/26 PG A","src":"Captação · Leads","pf":"meta","st":"ok","spend":"R$ 0","cpl":"—","leads":"—"},
@@ -44,11 +44,11 @@
     {"nm":"ID W25 · Vár. Cidades · LP Vídeo","src":"Captação · Leads","pf":"meta","st":"ok","spend":"R$ 0","cpl":"—","leads":"—"}
   ],
   "creatives": [
-    {"t":"CR-001 Quiz · A/B","meta":"Dez'26 · Leads","ctr":"7,00%","cpl":"R$ 6,86","ic":"video","live":true},
-    {"t":"CR-001 Quiz · Original","meta":"Dez'26 · Leads","ctr":"5,79%","cpl":"R$ 4,88","ic":"video","live":true},
-    {"t":"Plano Voo · Roteiro 2","meta":"W50 · Leads","ctr":"4,38%","cpl":"R$ 8,02","ic":"video","live":false},
+    {"t":"CR-001 Quiz · A/B","meta":"Dez'26 · Leads","ctr":"7,00%","cpl":"R$ 6,85","ic":"video","live":true},
+    {"t":"CR-001 Quiz · Original","meta":"Dez'26 · Leads","ctr":"5,79%","cpl":"R$ 4,93","ic":"video","live":true},
+    {"t":"Plano Voo · Roteiro 2","meta":"W50 · Leads","ctr":"4,38%","cpl":"R$ 7,66","ic":"video","live":false},
     {"t":"Plano Voo · Roteiro 1","meta":"W50 · Leads","ctr":"5,83%","cpl":"R$ 9,30","ic":"video","live":false},
-    {"t":"Plano Voo · Roteiro 5","meta":"W50 · Leads","ctr":"2,63%","cpl":"R$ 12,08","ic":"video","live":false},
-    {"t":"Plano Voo · Roteiro 4","meta":"W50 · Leads","ctr":"3,96%","cpl":"R$ 10,24","ic":"video","live":false}
+    {"t":"Plano Voo · Roteiro 5","meta":"W50 · Leads","ctr":"2,63%","cpl":"R$ 6,04","ic":"video","live":false},
+    {"t":"Plano Voo · Roteiro 4","meta":"W50 · Leads","ctr":"3,96%","cpl":"R$ 5,12","ic":"video","live":false}
   ]
 }
