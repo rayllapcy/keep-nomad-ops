@@ -1,7 +1,7 @@
 {
   "account": "CA · Keep Nomad",
-  "window": "8/12 – 14/12 (últimos 7 dias)",
-  "updated_at": "2026-12-16T01:21:00Z",
+  "window": "8–14 dez (últimos 7 dias)",
+  "updated_at": "2026-12-16T02:21:00Z",
   "kpis": [
     {"label":"Investimento · 7d","icon":"wallet","pre":"R$","val":"519,52","suf":"","ctx":"~R$ 74,22/dia","ctxClass":"flat","ctxIcon":"calendar-days"},
     {"label":"Leads qualif.","icon":"user-check","pre":"","val":"83","suf":"","ctx":"50% de 165 contatos","ctxClass":"flat","ctxIcon":"filter"},
@@ -45,10 +45,10 @@
   ],
   "creatives": [
     {"t":"CR-001 · Quiz (Principal)","meta":"Set'26 · Leads","ctr":"5,67%","cpl":"R$ 5,02","ic":"video","live":true},
-    {"t":"CR-001 · Quiz (A/B)","meta":"Set'26 · Teste A/B","ctr":"7,13%","cpl":"R$ 7,25","ic":"video","live":true},
-    {"t":"PDV · Rot.2","meta":"Dez'26 · Plano de Voo","ctr":"4,28%","cpl":"R$ 7,19","ic":"video","live":false},
-    {"t":"PDV · Rot.1","meta":"Dez'26 · Plano de Voo","ctr":"6,79%","cpl":"R$ 10,01","ic":"video","live":false},
-    {"t":"PDV · Rot.5","meta":"Dez'26 · Plano de Voo","ctr":"2,76%","cpl":"R$ 5,83","ic":"video","live":false},
-    {"t":"PDV · Rot.4","meta":"Dez'26 · Plano de Voo","ctr":"3,05%","cpl":"R$ 5,03","ic":"video","live":false}
+    {"t":"CR-001 · Quiz (A/B)","meta":"Set'26 · Teste A/B","ctr":"7,13%","cpl":"R$ 7,26","ic":"video","live":true},
+    {"t":"PDV · Rot.2","meta":"Dez'26 · Plano de Voo","ctr":"4,28%","cpl":"R$ 7,18","ic":"video","live":false},
+    {"t":"PDV · Rot.1","meta":"Dez'26 · Plano de Voo","ctr":"6,79%","cpl":"R$ 10,02","ic":"video","live":false},
+    {"t":"PDV · Rot.5","meta":"Dez'26 · Plano de Voo","ctr":"2,76%","cpl":"R$ 11,66","ic":"video","live":false},
+    {"t":"PDV · Rot.4","meta":"Dez'26 · Plano de Voo","ctr":"3,05%","cpl":"R$ 10,06","ic":"video","live":false}
   ]
 }
