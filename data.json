@@ -1,9 +1,9 @@
 {
   "account": "CA · Keep Nomad",
   "window": "10/12 – 16/12/2026 (últimos 7 dias)",
-  "updated_at": "2026-12-17T12:21:00Z",
+  "updated_at": "2026-12-17T13:21:00Z",
   "kpis": [
-    {"label":"Investimento · 7d","icon":"wallet","pre":"R$","val":"584,51","suf":"","ctx":"~R$ 83,50/dia","ctxClass":"flat","ctxIcon":"calendar-days"},
+    {"label":"Investimento · 7d","icon":"wallet","pre":"R$","val":"584,54","suf":"","ctx":"~R$ 83,51/dia","ctxClass":"flat","ctxIcon":"calendar-days"},
     {"label":"Leads qualif.","icon":"user-check","pre":"","val":"92","suf":"","ctx":"50% de 184 contatos","ctxClass":"flat","ctxIcon":"filter"},
     {"label":"CPL real","icon":"user-plus","pre":"R$","val":"6,35","suf":"","ctx":"qualif. por origem website","ctxClass":"up","ctxIcon":"check"},
     {"label":"CTR médio","icon":"mouse-pointer-click","pre":"","val":"5,78","suf":"%","ctx":"média 7 dias","ctxClass":"flat","ctxIcon":"minus"},
@@ -12,14 +12,14 @@
   ],
   "daily": {
     "labels": ["10/12","11/12","12/12","13/12","14/12","15/12","16/12"],
-    "spend": [47.83, 63.17, 84.62, 118.62, 87.5, 90.02, 92.75],
+    "spend": [47.83, 63.17, 84.62, 118.62, 87.5, 90.02, 92.78],
     "clicks": [65, 93, 95, 160, 140, 122, 132]
   },
   "health": {"ok":22,"warn":3,"crit":0},
   "campaigns": [
     {"nm":"Quiz Set. 2026","src":"Captação · Leads","pf":"meta","st":"warn","spend":"R$ 212","cpl":"R$ 4,70","leads":"45"},
     {"nm":"Quiz Set. · Teste A/B","src":"Captação · Leads","pf":"meta","st":"warn","spend":"R$ 210","cpl":"R$ 7,26","leads":"29"},
-    {"nm":"Quiz · Plano de Voo 11/12","src":"Captação · Leads","pf":"meta","st":"warn","spend":"R$ 162","cpl":"R$ 9,02","leads":"18"},
+    {"nm":"Quiz · Plano de Voo 11/12","src":"Captação · Leads","pf":"meta","st":"warn","spend":"R$ 162","cpl":"R$ 9,03","leads":"18"},
     {"nm":"MX Low Ticket · Isolado","src":"Vendas · Produtos","pf":"meta","st":"ok","spend":"R$ 0","cpl":"—","leads":"—"},
     {"nm":"MX Low Ticket","src":"Vendas · Produtos","pf":"meta","st":"ok","spend":"R$ 0","cpl":"—","leads":"—"},
     {"nm":"MX Lead Select · Pag A","src":"Captação · Leads","pf":"meta","st":"ok","spend":"R$ 0","cpl":"—","leads":"—"},
@@ -47,7 +47,7 @@
     {"t":"CR_001 · Quiz Set.","meta":"Set. 2026 · Leads BR","ctr":"5,77%","cpl":"R$ 4,68","ic":"video","live":true},
     {"t":"CR_001 · Quiz A/B","meta":"Set. 2026 · Leads BR","ctr":"7,15%","cpl":"R$ 6,87","ic":"video","live":true},
     {"t":"Plano de Voo · R2","meta":"Dez 2026 · Leads BR","ctr":"4,33%","cpl":"R$ 8,18","ic":"video","live":false},
-    {"t":"Plano de Voo · R1","meta":"Dez 2026 · Leads BR","ctr":"5,74%","cpl":"R$ 10,77","ic":"video","live":false},
+    {"t":"Plano de Voo · R1","meta":"Dez 2026 · Leads BR","ctr":"5,73%","cpl":"R$ 10,78","ic":"video","live":false},
     {"t":"Plano de Voo · R5","meta":"Dez 2026 · Leads BR","ctr":"2,98%","cpl":"R$ 7,09","ic":"video","live":false},
     {"t":"Plano de Voo · R4","meta":"Dez 2026 · Leads BR","ctr":"3,90%","cpl":"R$ 5,21","ic":"video","live":false}
   ]
