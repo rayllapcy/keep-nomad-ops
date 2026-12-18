@@ -1,54 +1,378 @@
 {
   "account": "CA · Keep Nomad",
   "window": "10/12 – 16/12 (últimos 7 dias)",
-  "updated_at": "2026-12-17T23:21:43Z",
+  "updated_at": "2026-12-18T00:21:34Z",
   "kpis": [
-    {"label":"Investimento · 7d","icon":"wallet","pre":"R$","val":"584,65","suf":"","ctx":"~R$ 83,52/dia","ctxClass":"flat","ctxIcon":"calendar-days"},
-    {"label":"Leads qualif.","icon":"user-check","pre":"","val":"92","suf":"","ctx":"50% de 184 contatos","ctxClass":"flat","ctxIcon":"filter"},
-    {"label":"CPL real","icon":"user-plus","pre":"R$","val":"6,35","suf":"","ctx":"qualif. por origem website","ctxClass":"up","ctxIcon":"check"},
-    {"label":"CTR médio","icon":"mouse-pointer-click","pre":"","val":"5,78","suf":"%","ctx":"média 7 dias","ctxClass":"flat","ctxIcon":"minus"},
-    {"label":"CPC médio","icon":"coins","pre":"R$","val":"0,72","suf":"","ctx":"custo por clique","ctxClass":"up","ctxIcon":"trending-down"},
-    {"label":"Impressões","icon":"eye","pre":"","val":"0,01","suf":"M","ctx":"807 cliques","ctxClass":"flat","ctxIcon":"users"}
+    {
+      "label": "Investimento · 7d",
+      "icon": "wallet",
+      "pre": "R$",
+      "val": "584,65",
+      "suf": "",
+      "ctx": "~R$ 83,52/dia",
+      "ctxClass": "flat",
+      "ctxIcon": "calendar-days"
+    },
+    {
+      "label": "Leads qualif.",
+      "icon": "user-check",
+      "pre": "",
+      "val": "92",
+      "suf": "",
+      "ctx": "50% de 184 contatos",
+      "ctxClass": "flat",
+      "ctxIcon": "filter"
+    },
+    {
+      "label": "CPL real",
+      "icon": "user-plus",
+      "pre": "R$",
+      "val": "6,35",
+      "suf": "",
+      "ctx": "qualif. por origem website",
+      "ctxClass": "up",
+      "ctxIcon": "check"
+    },
+    {
+      "label": "CTR médio",
+      "icon": "mouse-pointer-click",
+      "pre": "",
+      "val": "5,78",
+      "suf": "%",
+      "ctx": "média 7 dias",
+      "ctxClass": "flat",
+      "ctxIcon": "minus"
+    },
+    {
+      "label": "CPC médio",
+      "icon": "coins",
+      "pre": "R$",
+      "val": "0,72",
+      "suf": "",
+      "ctx": "custo por clique",
+      "ctxClass": "up",
+      "ctxIcon": "trending-down"
+    },
+    {
+      "label": "Impressões",
+      "icon": "eye",
+      "pre": "",
+      "val": "0,01",
+      "suf": "M",
+      "ctx": "807 cliques",
+      "ctxClass": "flat",
+      "ctxIcon": "users"
+    }
   ],
   "daily": {
-    "labels": ["10/12","11/12","12/12","13/12","14/12","15/12","16/12"],
-    "spend": [47.83, 63.17, 84.62, 118.62, 87.50, 90.02, 92.89],
-    "clicks": [65, 93, 95, 160, 140, 122, 132]
+    "labels": [
+      "10/12",
+      "11/12",
+      "12/12",
+      "13/12",
+      "14/12",
+      "15/12",
+      "16/12"
+    ],
+    "spend": [
+      47.83,
+      63.17,
+      84.62,
+      118.62,
+      87.5,
+      90.02,
+      92.89
+    ],
+    "clicks": [
+      65,
+      93,
+      95,
+      160,
+      140,
+      122,
+      132
+    ]
   },
-  "health": {"ok":22,"warn":3,"crit":0},
+  "health": {
+    "ok": 22,
+    "warn": 3,
+    "crit": 0
+  },
   "campaigns": [
-    {"nm":"Quiz · Captação","src":"Captação · Leads","pf":"meta","st":"warn","spend":"R$ 212","cpl":"R$ 4,70","leads":"45"},
-    {"nm":"Quiz · Teste AB","src":"Captação · Leads","pf":"meta","st":"warn","spend":"R$ 211","cpl":"R$ 7,26","leads":"29"},
-    {"nm":"Quiz · Plano de Voo","src":"Captação · Leads","pf":"meta","st":"warn","spend":"R$ 162","cpl":"R$ 9,03","leads":"18"},
-    {"nm":"MX · Low Ticket Isolado","src":"Conversão · Vendas","pf":"meta","st":"ok","spend":"R$ 0","cpl":"—","leads":"—"},
-    {"nm":"MX · Low Ticket","src":"Conversão · Vendas","pf":"meta","st":"ok","spend":"R$ 0","cpl":"—","leads":"—"},
-    {"nm":"MX · Select Leads PG A","src":"Captação · Leads","pf":"meta","st":"ok","spend":"R$ 0","cpl":"—","leads":"—"},
-    {"nm":"MX · Select Leads LP B V2","src":"Captação · Leads","pf":"meta","st":"ok","spend":"R$ 0","cpl":"—","leads":"—"},
-    {"nm":"MX · Select Leads V2","src":"Captação · Leads","pf":"meta","st":"ok","spend":"R$ 0","cpl":"—","leads":"—"},
-    {"nm":"MX · Select Leads LP B","src":"Captação · Leads","pf":"meta","st":"ok","spend":"R$ 0","cpl":"—","leads":"—"},
-    {"nm":"MX · Select Leads","src":"Captação · Leads","pf":"meta","st":"ok","spend":"R$ 0","cpl":"—","leads":"—"},
-    {"nm":"BR · Quiz V4 Ago","src":"Captação · Leads","pf":"meta","st":"ok","spend":"R$ 0","cpl":"—","leads":"—"},
-    {"nm":"BR · Quiz V3","src":"Captação · Leads","pf":"meta","st":"ok","spend":"R$ 0","cpl":"—","leads":"—"},
-    {"nm":"BR · Quiz V2","src":"Captação · Leads","pf":"meta","st":"ok","spend":"R$ 0","cpl":"—","leads":"—"},
-    {"nm":"BR · Quiz Cópia","src":"Captação · Leads","pf":"meta","st":"ok","spend":"R$ 0","cpl":"—","leads":"—"},
-    {"nm":"BR · Quiz V1","src":"Captação · Leads","pf":"meta","st":"ok","spend":"R$ 0","cpl":"—","leads":"—"},
-    {"nm":"W29 · LP Lovable F4","src":"Captação · Leads","pf":"meta","st":"ok","spend":"R$ 0","cpl":"—","leads":"—"},
-    {"nm":"W27 · LP Form F3","src":"Captação · Leads","pf":"meta","st":"ok","spend":"R$ 0","cpl":"—","leads":"—"},
-    {"nm":"W27 · LP Botão F2","src":"Captação · Leads","pf":"meta","st":"ok","spend":"R$ 0","cpl":"—","leads":"—"},
-    {"nm":"W27 · LP Video F2","src":"Captação · Leads","pf":"meta","st":"ok","spend":"R$ 0","cpl":"—","leads":"—"},
-    {"nm":"W27 · LP Botão F1","src":"Captação · Leads","pf":"meta","st":"ok","spend":"R$ 0","cpl":"—","leads":"—"},
-    {"nm":"W27 · LP Video F1","src":"Captação · Leads","pf":"meta","st":"ok","spend":"R$ 0","cpl":"—","leads":"—"},
-    {"nm":"BR · LP Captação V1","src":"Captação · Leads","pf":"meta","st":"ok","spend":"R$ 0","cpl":"—","leads":"—"},
-    {"nm":"ID · W25 Botão F3","src":"Captação · Leads","pf":"meta","st":"ok","spend":"R$ 0","cpl":"—","leads":"—"},
-    {"nm":"ID · W25 Botão","src":"Captação · Leads","pf":"meta","st":"ok","spend":"R$ 0","cpl":"—","leads":"—"},
-    {"nm":"ID · W25 Video","src":"Captação · Leads","pf":"meta","st":"ok","spend":"R$ 0","cpl":"—","leads":"—"}
+    {
+      "nm": "Quiz · Captação",
+      "src": "Captação · Leads",
+      "pf": "meta",
+      "st": "warn",
+      "spend": "R$ 212",
+      "cpl": "R$ 4,70",
+      "leads": "45"
+    },
+    {
+      "nm": "Quiz · Teste AB",
+      "src": "Captação · Leads",
+      "pf": "meta",
+      "st": "warn",
+      "spend": "R$ 211",
+      "cpl": "R$ 7,26",
+      "leads": "29"
+    },
+    {
+      "nm": "Quiz · Plano de Voo",
+      "src": "Captação · Leads",
+      "pf": "meta",
+      "st": "warn",
+      "spend": "R$ 162",
+      "cpl": "R$ 9,03",
+      "leads": "18"
+    },
+    {
+      "nm": "MX · Low Ticket Isolado",
+      "src": "Conversão · Vendas",
+      "pf": "meta",
+      "st": "ok",
+      "spend": "R$ 0",
+      "cpl": "—",
+      "leads": "—"
+    },
+    {
+      "nm": "MX · Low Ticket",
+      "src": "Conversão · Vendas",
+      "pf": "meta",
+      "st": "ok",
+      "spend": "R$ 0",
+      "cpl": "—",
+      "leads": "—"
+    },
+    {
+      "nm": "MX · Select Leads PG A",
+      "src": "Captação · Leads",
+      "pf": "meta",
+      "st": "ok",
+      "spend": "R$ 0",
+      "cpl": "—",
+      "leads": "—"
+    },
+    {
+      "nm": "MX · Select Leads LP B V2",
+      "src": "Captação · Leads",
+      "pf": "meta",
+      "st": "ok",
+      "spend": "R$ 0",
+      "cpl": "—",
+      "leads": "—"
+    },
+    {
+      "nm": "MX · Select Leads V2",
+      "src": "Captação · Leads",
+      "pf": "meta",
+      "st": "ok",
+      "spend": "R$ 0",
+      "cpl": "—",
+      "leads": "—"
+    },
+    {
+      "nm": "MX · Select Leads LP B",
+      "src": "Captação · Leads",
+      "pf": "meta",
+      "st": "ok",
+      "spend": "R$ 0",
+      "cpl": "—",
+      "leads": "—"
+    },
+    {
+      "nm": "MX · Select Leads",
+      "src": "Captação · Leads",
+      "pf": "meta",
+      "st": "ok",
+      "spend": "R$ 0",
+      "cpl": "—",
+      "leads": "—"
+    },
+    {
+      "nm": "BR · Quiz V4 Ago",
+      "src": "Captação · Leads",
+      "pf": "meta",
+      "st": "ok",
+      "spend": "R$ 0",
+      "cpl": "—",
+      "leads": "—"
+    },
+    {
+      "nm": "BR · Quiz V3",
+      "src": "Captação · Leads",
+      "pf": "meta",
+      "st": "ok",
+      "spend": "R$ 0",
+      "cpl": "—",
+      "leads": "—"
+    },
+    {
+      "nm": "BR · Quiz V2",
+      "src": "Captação · Leads",
+      "pf": "meta",
+      "st": "ok",
+      "spend": "R$ 0",
+      "cpl": "—",
+      "leads": "—"
+    },
+    {
+      "nm": "BR · Quiz Cópia",
+      "src": "Captação · Leads",
+      "pf": "meta",
+      "st": "ok",
+      "spend": "R$ 0",
+      "cpl": "—",
+      "leads": "—"
+    },
+    {
+      "nm": "BR · Quiz V1",
+      "src": "Captação · Leads",
+      "pf": "meta",
+      "st": "ok",
+      "spend": "R$ 0",
+      "cpl": "—",
+      "leads": "—"
+    },
+    {
+      "nm": "W29 · LP Lovable F4",
+      "src": "Captação · Leads",
+      "pf": "meta",
+      "st": "ok",
+      "spend": "R$ 0",
+      "cpl": "—",
+      "leads": "—"
+    },
+    {
+      "nm": "W27 · LP Form F3",
+      "src": "Captação · Leads",
+      "pf": "meta",
+      "st": "ok",
+      "spend": "R$ 0",
+      "cpl": "—",
+      "leads": "—"
+    },
+    {
+      "nm": "W27 · LP Botão F2",
+      "src": "Captação · Leads",
+      "pf": "meta",
+      "st": "ok",
+      "spend": "R$ 0",
+      "cpl": "—",
+      "leads": "—"
+    },
+    {
+      "nm": "W27 · LP Video F2",
+      "src": "Captação · Leads",
+      "pf": "meta",
+      "st": "ok",
+      "spend": "R$ 0",
+      "cpl": "—",
+      "leads": "—"
+    },
+    {
+      "nm": "W27 · LP Botão F1",
+      "src": "Captação · Leads",
+      "pf": "meta",
+      "st": "ok",
+      "spend": "R$ 0",
+      "cpl": "—",
+      "leads": "—"
+    },
+    {
+      "nm": "W27 · LP Video F1",
+      "src": "Captação · Leads",
+      "pf": "meta",
+      "st": "ok",
+      "spend": "R$ 0",
+      "cpl": "—",
+      "leads": "—"
+    },
+    {
+      "nm": "BR · LP Captação V1",
+      "src": "Captação · Leads",
+      "pf": "meta",
+      "st": "ok",
+      "spend": "R$ 0",
+      "cpl": "—",
+      "leads": "—"
+    },
+    {
+      "nm": "ID · W25 Botão F3",
+      "src": "Captação · Leads",
+      "pf": "meta",
+      "st": "ok",
+      "spend": "R$ 0",
+      "cpl": "—",
+      "leads": "—"
+    },
+    {
+      "nm": "ID · W25 Botão",
+      "src": "Captação · Leads",
+      "pf": "meta",
+      "st": "ok",
+      "spend": "R$ 0",
+      "cpl": "—",
+      "leads": "—"
+    },
+    {
+      "nm": "ID · W25 Video",
+      "src": "Captação · Leads",
+      "pf": "meta",
+      "st": "ok",
+      "spend": "R$ 0",
+      "cpl": "—",
+      "leads": "—"
+    }
   ],
   "creatives": [
-    {"t":"CR-001 · Quiz","meta":"W50 · Captação Leads","ctr":"5,77%","cpl":"R$ 4,68","ic":"video","live":true},
-    {"t":"CR-001 · Quiz AB","meta":"W50 · Teste A/B","ctr":"7,15%","cpl":"R$ 6,87","ic":"video","live":true},
-    {"t":"Plano Voo · Roteiro 2","meta":"W51 · Plano de Voo","ctr":"4,33%","cpl":"R$ 8,18","ic":"video","live":false},
-    {"t":"Plano Voo · Roteiro 1","meta":"W51 · Plano de Voo","ctr":"5,73%","cpl":"R$ 10,78","ic":"video","live":false},
-    {"t":"Plano Voo · Roteiro 5","meta":"W51 · Plano de Voo","ctr":"2,98%","cpl":"R$ 7,09","ic":"video","live":false},
-    {"t":"Plano Voo · Roteiro 4","meta":"W51 · Plano de Voo","ctr":"3,90%","cpl":"R$ 5,21","ic":"video","live":false}
+    {
+      "t": "CR-001 · Quiz",
+      "meta": "W50 · Captação Leads",
+      "ctr": "5,77%",
+      "cpl": "R$ 4,68",
+      "ic": "video",
+      "live": true
+    },
+    {
+      "t": "CR-001 · Quiz AB",
+      "meta": "W50 · Teste A/B",
+      "ctr": "7,15%",
+      "cpl": "R$ 6,98",
+      "ic": "video",
+      "live": true
+    },
+    {
+      "t": "Plano Voo · Roteiro 2",
+      "meta": "W51 · Plano de Voo",
+      "ctr": "4,33%",
+      "cpl": "R$ 8,50",
+      "ic": "video",
+      "live": false
+    },
+    {
+      "t": "Plano Voo · Roteiro 1",
+      "meta": "W51 · Plano de Voo",
+      "ctr": "5,73%",
+      "cpl": "R$ 10,78",
+      "ic": "video",
+      "live": false
+    },
+    {
+      "t": "Plano Voo · Roteiro 5",
+      "meta": "W51 · Plano de Voo",
+      "ctr": "2,98%",
+      "cpl": "R$ 14,18",
+      "ic": "video",
+      "live": false
+    },
+    {
+      "t": "Plano Voo · Roteiro 4",
+      "meta": "W51 · Plano de Voo",
+      "ctr": "3,90%",
+      "cpl": "R$ 10,42",
+      "ic": "video",
+      "live": false
+    }
   ]
 }
