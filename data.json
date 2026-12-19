@@ -1,7 +1,7 @@
 {
   "account": "CA · Keep Nomad",
   "window": "12/12 – 18/12 (últimos 7 dias)",
-  "updated_at": "2026-12-19T16:21:42Z",
+  "updated_at": "2026-12-19T17:21:33Z",
   "kpis": [
     {
       "label": "Investimento · 7d",
@@ -30,7 +30,7 @@
       "val": "6,85",
       "suf": "",
       "ctx": "qualif. por origem website",
-      "ctxClass": "up",
+      "ctxClass": "flat",
       "ctxIcon": "check"
     },
     {
