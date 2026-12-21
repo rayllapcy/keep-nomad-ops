@@ -1,15 +1,15 @@
 {
   "account": "CA · Keep Nomad",
-  "window": "13/12 – 19/12 (últimos 7 dias)",
-  "updated_at": "2026-12-21T02:21:38Z",
+  "window": "14/12 – 20/12 (últimos 7 dias)",
+  "updated_at": "2026-12-21T03:21:35Z",
   "kpis": [
     {
       "label": "Investimento · 7d",
       "icon": "wallet",
       "pre": "R$",
-      "val": "627,62",
+      "val": "622,10",
       "suf": "",
-      "ctx": "~R$ 89,66/dia",
+      "ctx": "~R$ 88,87/dia",
       "ctxClass": "flat",
       "ctxIcon": "calendar-days"
     },
@@ -17,9 +17,9 @@
       "label": "Leads qualif.",
       "icon": "user-check",
       "pre": "",
-      "val": "98",
+      "val": "99",
       "suf": "",
-      "ctx": "50% de 196 contatos",
+      "ctx": "50% de 198 contatos",
       "ctxClass": "flat",
       "ctxIcon": "filter"
     },
@@ -27,7 +27,7 @@
       "label": "CPL real",
       "icon": "user-plus",
       "pre": "R$",
-      "val": "6,40",
+      "val": "6,28",
       "suf": "",
       "ctx": "qualif. por origem website",
       "ctxClass": "flat",
@@ -37,7 +37,7 @@
       "label": "CTR médio",
       "icon": "mouse-pointer-click",
       "pre": "",
-      "val": "5,71",
+      "val": "5,78",
       "suf": "%",
       "ctx": "média 7 dias",
       "ctxClass": "flat",
@@ -59,38 +59,38 @@
       "pre": "",
       "val": "0,015",
       "suf": "M",
-      "ctx": "856 cliques",
+      "ctx": "853 cliques",
       "ctxClass": "flat",
       "ctxIcon": "users"
     }
   ],
   "daily": {
     "labels": [
-      "13/12",
       "14/12",
       "15/12",
       "16/12",
       "17/12",
       "18/12",
-      "19/12"
+      "19/12",
+      "20/12"
     ],
     "spend": [
-      118.62,
       87.5,
       90.02,
       92.89,
       75.49,
       81.17,
-      81.93
+      81.93,
+      113.1
     ],
     "clicks": [
-      160,
       140,
       122,
       132,
       109,
       94,
-      99
+      99,
+      157
     ]
   },
   "health": {
@@ -100,13 +100,13 @@
   },
   "campaigns": [
     {
-      "nm": "Quiz · Plano de Voo",
+      "nm": "Quiz · Teste AB",
       "src": "Captação · Leads",
       "pf": "meta",
       "st": "warn",
-      "spend": "R$ 209",
-      "cpl": "R$ 8,37",
-      "leads": "25"
+      "spend": "R$ 210",
+      "cpl": "R$ 7,77",
+      "leads": "27"
     },
     {
       "nm": "Quiz · Captação",
@@ -114,17 +114,17 @@
       "pf": "meta",
       "st": "warn",
       "spend": "R$ 209",
-      "cpl": "R$ 4,45",
-      "leads": "47"
+      "cpl": "R$ 4,53",
+      "leads": "46"
     },
     {
-      "nm": "Quiz · Teste AB",
+      "nm": "Quiz · Plano de Voo",
       "src": "Captação · Leads",
       "pf": "meta",
       "st": "warn",
-      "spend": "R$ 209",
-      "cpl": "R$ 7,74",
-      "leads": "27"
+      "spend": "R$ 204",
+      "cpl": "R$ 7,84",
+      "leads": "26"
     },
     {
       "nm": "MX · Low Ticket Isolado",
@@ -330,46 +330,46 @@
       "t": "CR-001 · Quiz",
       "meta": "W50 · Captação Leads",
       "ctr": "6,15%",
-      "cpl": "R$ 4,52",
+      "cpl": "R$ 4,60",
       "ic": "video",
       "live": true
     },
     {
       "t": "CR-001 · Quiz AB",
       "meta": "W50 · Teste A/B",
-      "ctr": "6,80%",
-      "cpl": "R$ 7,70",
+      "ctr": "6,89%",
+      "cpl": "R$ 7,80",
       "ic": "video",
       "live": true
     },
     {
       "t": "Plano Voo · Roteiro 2",
       "meta": "W51 · Plano de Voo",
-      "ctr": "4,42%",
-      "cpl": "R$ 7,62",
+      "ctr": "4,56%",
+      "cpl": "R$ 7,02",
       "ic": "video",
       "live": false
     },
     {
       "t": "Plano Voo · Roteiro 1",
       "meta": "W51 · Plano de Voo",
-      "ctr": "4,79%",
-      "cpl": "R$ 13,68",
+      "ctr": "4,26%",
+      "cpl": "R$ 17,18",
       "ic": "video",
       "live": false
     },
     {
       "t": "CR-003 · Quiz AB",
       "meta": "W50 · Teste A/B",
-      "ctr": "8,21%",
-      "cpl": "R$ 14,34",
+      "ctr": "7,63%",
+      "cpl": "R$ 9,42",
       "ic": "video",
       "live": false
     },
     {
       "t": "Plano Voo · Roteiro 5",
       "meta": "W51 · Plano de Voo",
-      "ctr": "5,00%",
+      "ctr": "5,77%",
       "cpl": "—",
       "ic": "video",
       "live": false
