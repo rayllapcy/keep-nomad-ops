@@ -1,7 +1,7 @@
 {
   "account": "CA · Keep Nomad",
   "window": "14/12 – 20/12 (últimos 7 dias)",
-  "updated_at": "2026-12-21T05:21:43Z",
+  "updated_at": "2026-12-21T06:25:00Z",
   "kpis": [
     {
       "label": "Investimento · 7d",
@@ -329,7 +329,7 @@
     {
       "t": "CR-001 · Quiz",
       "meta": "W50 · Captação Leads",
-      "ctr": "6,15%",
+      "ctr": "6,14%",
       "cpl": "R$ 4,60",
       "ic": "video",
       "live": true
