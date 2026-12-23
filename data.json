@@ -1,13 +1,13 @@
 {
   "account": "CA · Keep Nomad",
   "window": "16/12 – 22/12 (últimos 7 dias)",
-  "updated_at": "2026-12-23T05:21:36Z",
+  "updated_at": "2026-12-23T06:21:39Z",
   "kpis": [
     {
       "label": "Investimento · 7d",
       "icon": "wallet",
       "pre": "R$",
-      "val": "622,71",
+      "val": "622,73",
       "suf": "",
       "ctx": "~R$ 88,96/dia",
       "ctxClass": "flat",
@@ -80,7 +80,7 @@
       81.17,
       81.93,
       113.34,
-      87.37,
+      87.39,
       90.52
     ],
     "clicks": [
@@ -329,7 +329,7 @@
     {
       "t": "CR-001 · Quiz",
       "meta": "W50 · Captação Leads",
-      "ctr": "6,35%",
+      "ctr": "6,34%",
       "cpl": "R$ 5,26",
       "ic": "video",
       "live": true
