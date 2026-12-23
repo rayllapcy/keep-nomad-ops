@@ -1,13 +1,13 @@
 {
   "account": "CA · Keep Nomad",
   "window": "16/12 – 22/12 (últimos 7 dias)",
-  "updated_at": "2026-12-23T14:21:43Z",
+  "updated_at": "2026-12-23T15:21:41Z",
   "kpis": [
     {
       "label": "Investimento · 7d",
       "icon": "wallet",
       "pre": "R$",
-      "val": "622,73",
+      "val": "622,74",
       "suf": "",
       "ctx": "~R$ 88,96/dia",
       "ctxClass": "flat",
@@ -81,7 +81,7 @@
       81.93,
       113.34,
       87.39,
-      90.52
+      90.53
     ],
     "clicks": [
       132,
