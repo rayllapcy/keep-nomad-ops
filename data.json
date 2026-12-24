@@ -1,15 +1,15 @@
 {
   "account": "CA · Keep Nomad",
   "window": "17/12 – 23/12 (últimos 7 dias)",
-  "updated_at": "2026-12-24T03:25:00Z",
+  "updated_at": "2026-12-24T04:21:45Z",
   "kpis": [
     {
       "label": "Investimento · 7d",
       "icon": "wallet",
       "pre": "R$",
-      "val": "614,19",
+      "val": "614,27",
       "suf": "",
-      "ctx": "~R$ 87,74/dia",
+      "ctx": "~R$ 87,75/dia",
       "ctxClass": "flat",
       "ctxIcon": "calendar-days"
     },
@@ -19,7 +19,7 @@
       "pre": "",
       "val": "93",
       "suf": "",
-      "ctx": "50% de 186 contatos",
+      "ctx": "50% de 187 contatos",
       "ctxClass": "flat",
       "ctxIcon": "filter"
     },
@@ -27,7 +27,7 @@
       "label": "CPL real",
       "icon": "user-plus",
       "pre": "R$",
-      "val": "6,60",
+      "val": "6,61",
       "suf": "",
       "ctx": "qualif. por origem website",
       "ctxClass": "flat",
@@ -81,7 +81,7 @@
       113.34,
       87.39,
       90.53,
-      84.34
+      84.42
     ],
     "clicks": [
       109,
@@ -105,8 +105,8 @@
       "pf": "meta",
       "st": "warn",
       "spend": "R$ 207",
-      "cpl": "R$ 6,91",
-      "leads": "30"
+      "cpl": "R$ 7,15",
+      "leads": "29"
     },
     {
       "nm": "Quiz · Teste AB",
@@ -337,7 +337,7 @@
     {
       "t": "Plano Voo · Roteiro 2",
       "meta": "W51 · Plano de Voo",
-      "ctr": "4,65%",
+      "ctr": "4,64%",
       "cpl": "R$ 6,99",
       "ic": "video",
       "live": true
