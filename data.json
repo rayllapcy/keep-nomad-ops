@@ -1,15 +1,15 @@
 {
   "account": "CA · Keep Nomad",
   "window": "18/12 – 24/12 (últimos 7 dias)",
-  "updated_at": "2026-12-25T03:21:44Z",
+  "updated_at": "2026-12-25T04:21:39Z",
   "kpis": [
     {
       "label": "Investimento · 7d",
       "icon": "wallet",
       "pre": "R$",
-      "val": "611,73",
+      "val": "611,82",
       "suf": "",
-      "ctx": "~R$ 87,39/dia",
+      "ctx": "~R$ 87,40/dia",
       "ctxClass": "flat",
       "ctxIcon": "calendar-days"
     },
@@ -17,9 +17,9 @@
       "label": "Leads qualif.",
       "icon": "user-check",
       "pre": "",
-      "val": "89",
+      "val": "90",
       "suf": "",
-      "ctx": "50% de 178 contatos",
+      "ctx": "50% de 179 contatos",
       "ctxClass": "flat",
       "ctxIcon": "filter"
     },
@@ -27,7 +27,7 @@
       "label": "CPL real",
       "icon": "user-plus",
       "pre": "R$",
-      "val": "6,87",
+      "val": "6,80",
       "suf": "",
       "ctx": "qualif. por origem website",
       "ctxClass": "flat",
@@ -81,7 +81,7 @@
       87.39,
       90.53,
       84.42,
-      72.95
+      73.04
     ],
     "clicks": [
       94,
@@ -123,8 +123,8 @@
       "pf": "meta",
       "st": "warn",
       "spend": "R$ 199",
-      "cpl": "R$ 5,53",
-      "leads": "36"
+      "cpl": "R$ 5,38",
+      "leads": "37"
     },
     {
       "nm": "MX · Low Ticket Isolado",
@@ -337,8 +337,8 @@
     {
       "t": "CR-001 · Quiz",
       "meta": "W50 · Captação Leads",
-      "ctr": "6,49%",
-      "cpl": "R$ 5,44",
+      "ctr": "6,48%",
+      "cpl": "R$ 5,36",
       "ic": "video",
       "live": true
     },
