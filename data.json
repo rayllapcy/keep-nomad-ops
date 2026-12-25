@@ -1,7 +1,7 @@
 {
   "account": "CA · Keep Nomad",
   "window": "18/12 – 24/12 (últimos 7 dias)",
-  "updated_at": "2026-12-25T21:21:39Z",
+  "updated_at": "2026-12-25T22:21:45Z",
   "kpis": [
     {
       "label": "Investimento · 7d",
@@ -353,7 +353,7 @@
     {
       "t": "CR-003 · Quiz AB",
       "meta": "W50 · Teste A/B",
-      "ctr": "6,20%",
+      "ctr": "6,19%",
       "cpl": "R$ 5,72",
       "ic": "video",
       "live": false
