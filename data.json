@@ -1,15 +1,15 @@
 {
   "account": "CA · Keep Nomad",
   "window": "19/12 – 25/12 (últimos 7 dias)",
-  "updated_at": "2026-12-26T03:22:00Z",
+  "updated_at": "2026-12-26T04:21:37Z",
   "kpis": [
     {
       "label": "Investimento · 7d",
       "icon": "wallet",
       "pre": "R$",
-      "val": "639,57",
+      "val": "639,72",
       "suf": "",
-      "ctx": "~R$ 91,37/dia",
+      "ctx": "~R$ 91,39/dia",
       "ctxClass": "flat",
       "ctxIcon": "calendar-days"
     },
@@ -37,7 +37,7 @@
       "label": "CTR médio",
       "icon": "mouse-pointer-click",
       "pre": "",
-      "val": "5,19",
+      "val": "5,89",
       "suf": "%",
       "ctx": "média 7 dias",
       "ctxClass": "flat",
@@ -47,7 +47,7 @@
       "label": "CPC médio",
       "icon": "coins",
       "pre": "R$",
-      "val": "0,84",
+      "val": "0,74",
       "suf": "",
       "ctx": "custo por clique",
       "ctxClass": "up",
@@ -59,7 +59,7 @@
       "pre": "",
       "val": "0,015",
       "suf": "M",
-      "ctx": "763 cliques",
+      "ctx": "865 cliques",
       "ctxClass": "flat",
       "ctxIcon": "users"
     }
@@ -81,7 +81,7 @@
       90.53,
       84.42,
       73.11,
-      108.85
+      109.0
     ],
     "clicks": [
       99,
@@ -90,7 +90,7 @@
       126,
       112,
       94,
-      133
+      135
     ]
   },
   "health": {
@@ -123,8 +123,8 @@
       "pf": "meta",
       "st": "warn",
       "spend": "R$ 213",
-      "cpl": "R$ 8,19",
-      "leads": "26"
+      "cpl": "R$ 7,89",
+      "leads": "27"
     },
     {
       "nm": "MX · Low Ticket Isolado",
@@ -329,8 +329,8 @@
     {
       "t": "CR-001 · Quiz",
       "meta": "W50 · Captação Leads",
-      "ctr": "6,52%",
-      "cpl": "R$ 6,13",
+      "ctr": "6,56%",
+      "cpl": "R$ 6,14",
       "ic": "video",
       "live": true
     },
@@ -346,7 +346,7 @@
       "t": "CR-001 · Quiz AB",
       "meta": "W50 · Teste A/B",
       "ctr": "6,66%",
-      "cpl": "R$ 8,77",
+      "cpl": "R$ 8,78",
       "ic": "video",
       "live": false
     },
@@ -362,7 +362,7 @@
       "t": "Plano Voo · Roteiro 1",
       "meta": "W51 · Plano de Voo",
       "ctr": "6,75%",
-      "cpl": "R$ 4,12",
+      "cpl": "R$ 5,48",
       "ic": "video",
       "live": false
     },
@@ -370,7 +370,7 @@
       "t": "CR-003 · Quiz",
       "meta": "W50 · Captação Leads",
       "ctr": "5,45%",
-      "cpl": "R$ 4,77",
+      "cpl": "R$ 4,78",
       "ic": "video",
       "live": false
     }
