@@ -1,7 +1,7 @@
 {
   "account": "CA · Keep Nomad",
   "window": "19/12 – 25/12 (últimos 7 dias)",
-  "updated_at": "2026-12-26T16:21:44Z",
+  "updated_at": "2026-12-26T17:21:43Z",
   "kpis": [
     {
       "label": "Investimento · 7d",
@@ -330,7 +330,7 @@
       "t": "CR-001 · Quiz",
       "meta": "W50 · Captação Leads",
       "ctr": "6,56%",
-      "cpl": "R$ 6,13",
+      "cpl": "R$ 6,14",
       "ic": "video",
       "live": true
     },
@@ -346,7 +346,7 @@
       "t": "CR-001 · Quiz AB",
       "meta": "W50 · Teste A/B",
       "ctr": "6,66%",
-      "cpl": "R$ 8,77",
+      "cpl": "R$ 8,78",
       "ic": "video",
       "live": false
     },
@@ -362,7 +362,7 @@
       "t": "Plano Voo · Roteiro 1",
       "meta": "W51 · Plano de Voo",
       "ctr": "6,75%",
-      "cpl": "R$ 4,12",
+      "cpl": "R$ 5,48",
       "ic": "video",
       "live": false
     },
@@ -370,7 +370,7 @@
       "t": "CR-003 · Quiz",
       "meta": "W50 · Captação Leads",
       "ctr": "5,45%",
-      "cpl": "R$ 4,77",
+      "cpl": "R$ 4,78",
       "ic": "video",
       "live": false
     }
