@@ -1,15 +1,15 @@
 {
   "account": "CA · Keep Nomad",
-  "window": "24/12 – 30/12 (últimos 7 dias)",
-  "updated_at": "2027-01-01T02:21:27Z",
+  "window": "25/12 – 31/12 (últimos 7 dias)",
+  "updated_at": "2027-01-01T03:21:38Z",
   "kpis": [
     {
       "label": "Investimento · 7d",
       "icon": "wallet",
       "pre": "R$",
-      "val": "625,86",
+      "val": "631,46",
       "suf": "",
-      "ctx": "~R$ 89,41/dia",
+      "ctx": "~R$ 90,21/dia",
       "ctxClass": "flat",
       "ctxIcon": "calendar-days"
     },
@@ -17,9 +17,9 @@
       "label": "Leads qualif.",
       "icon": "user-check",
       "pre": "",
-      "val": "113",
+      "val": "116",
       "suf": "",
-      "ctx": "50% de 226 contatos",
+      "ctx": "50% de 232 contatos",
       "ctxClass": "flat",
       "ctxIcon": "filter"
     },
@@ -27,7 +27,7 @@
       "label": "CPL real",
       "icon": "user-plus",
       "pre": "R$",
-      "val": "5,54",
+      "val": "5,44",
       "suf": "",
       "ctx": "qualif. por origem website",
       "ctxClass": "up",
@@ -47,7 +47,7 @@
       "label": "CPC médio",
       "icon": "coins",
       "pre": "R$",
-      "val": "0,65",
+      "val": "0,63",
       "suf": "",
       "ctx": "custo por clique",
       "ctxClass": "up",
@@ -59,38 +59,38 @@
       "pre": "",
       "val": "0,02",
       "suf": "M",
-      "ctx": "969 cliques",
+      "ctx": "1.000 cliques",
       "ctxClass": "flat",
       "ctxIcon": "users"
     }
   ],
   "daily": {
     "labels": [
-      "24/12",
       "25/12",
       "26/12",
       "27/12",
       "28/12",
       "29/12",
-      "30/12"
+      "30/12",
+      "31/12"
     ],
     "spend": [
-      73.11,
       109.03,
       69.3,
       118.03,
       93.72,
       87.81,
-      74.86
+      74.86,
+      78.71
     ],
     "clicks": [
-      94,
       135,
       95,
       193,
       140,
       170,
-      142
+      142,
+      125
     ]
   },
   "health": {
@@ -104,9 +104,18 @@
       "src": "Captação · Leads",
       "pf": "meta",
       "st": "warn",
-      "spend": "R$ 209",
-      "cpl": "R$ 4,75",
-      "leads": "44"
+      "spend": "R$ 212",
+      "cpl": "R$ 4,94",
+      "leads": "43"
+    },
+    {
+      "nm": "Quiz · Captação",
+      "src": "Captação · Leads",
+      "pf": "meta",
+      "st": "warn",
+      "spend": "R$ 210",
+      "cpl": "R$ 4,56",
+      "leads": "46"
     },
     {
       "nm": "Quiz · Teste AB",
@@ -114,17 +123,8 @@
       "pf": "meta",
       "st": "warn",
       "spend": "R$ 209",
-      "cpl": "R$ 8,35",
-      "leads": "25"
-    },
-    {
-      "nm": "Quiz · Captação",
-      "src": "Captação · Leads",
-      "pf": "meta",
-      "st": "warn",
-      "spend": "R$ 208",
-      "cpl": "R$ 4,72",
-      "leads": "44"
+      "cpl": "R$ 7,75",
+      "leads": "27"
     },
     {
       "nm": "MX · Low Ticket Isolado",
@@ -329,48 +329,48 @@
     {
       "t": "Plano Voo · Roteiro 2",
       "meta": "W51 · Plano de Voo",
-      "ctr": "4,80%",
-      "cpl": "R$ 4,70",
+      "ctr": "4,70%",
+      "cpl": "R$ 4,92",
       "ic": "video",
       "live": true
     },
     {
       "t": "CR-001 · Quiz",
       "meta": "W50 · Captação Leads",
-      "ctr": "6,27%",
-      "cpl": "R$ 4,94",
+      "ctr": "6,20%",
+      "cpl": "R$ 4,81",
       "ic": "video",
       "live": true
     },
     {
       "t": "CR-001 · Quiz AB",
       "meta": "W50 · Teste A/B",
-      "ctr": "5,47%",
-      "cpl": "R$ 8,84",
+      "ctr": "5,62%",
+      "cpl": "R$ 8,32",
       "ic": "video",
       "live": false
     },
     {
       "t": "CR-003 · Quiz AB",
       "meta": "W50 · Teste A/B",
-      "ctr": "5,61%",
-      "cpl": "R$ 7,36",
+      "ctr": "6,16%",
+      "cpl": "R$ 6,02",
       "ic": "video",
       "live": false
     },
     {
       "t": "CR-003 · Quiz",
       "meta": "W50 · Captação Leads",
-      "ctr": "7,33%",
-      "cpl": "R$ 2,88",
+      "ctr": "7,88%",
+      "cpl": "R$ 2,93",
       "ic": "video",
       "live": false
     },
     {
       "t": "Plano Voo · Roteiro 1",
       "meta": "W51 · Plano de Voo",
-      "ctr": "4,88%",
-      "cpl": "R$ 11,76",
+      "ctr": "3,30%",
+      "cpl": "—",
       "ic": "video",
       "live": false
     }
